@@ -2,11 +2,11 @@
 
 Coordination record for bringing railspike.dev up to date with Railspike as it now works, and for the two product changes the site will show. It is not a Railspike artifact and approves no implementation. Each item is its own Railspike cycle. Requested by Ilya Gulko on 2026-11-30 ("please begin"). Approver: Ilya Gulko; no delegation.
 
-Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-beta.2` (`4c0072b`), not yet on `main`. Written by the one-shot [website_refresh_checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md).
+Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-beta.2` (`4c0072b`). Since 2026-11-30 they are also on `railspike` `main` (`f09445c`, same tree as tag `v0.7.0-beta.2`). Written by the one-shot [website_refresh_checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md).
 
 ## Resume here
 
-Next: item 1 `handoff_prompt_refinements` (staged), Step 1; waiting on open question 3, which Step 1 can settle. Item 3 can start in parallel at Step 2 once open question 2 is answered. Branch: none yet; each item creates its own. Product base `feat/v0.7.0-beta.2` at `4c0072b`; site base `rlspk.github.io` `main` at `189733b`. Last session: 2026-11-30.
+Next: item 1 `handoff_prompt_refinements` (staged), Step 1; not started, and it starts only when the maintainer asks. Step 1 can settle open question 3. Item 3 can start in parallel at Step 2 once open question 2 is answered. Branch: none yet; each item creates its own. Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist's branch `feat/website-refresh-checklist` still needs `origin/main` (`24581a4`) merged in; that waits on the maintainer. Last session: 2026-11-30.
 
 ## Reuse inventory
 
@@ -21,9 +21,10 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
 
 ## Items
 
-- [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`. Plans: pending.
+- [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`, now `railspike` `main` (2026-11-30). Plans: pending.
   - Status: not started
 - [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`. The exact version still needs explicit confirmation under `AGENTS.md`. Waits on item 1 and open question 1. Record: pending.
+  - Update 2026-11-30: `v0.7.0-beta.2` was published as a pre-release on 2026-11-24, and its work is on `main`. Item 2 is now the first plain release after it. Stable Latest is still `v0.6.1`.
   - Status: not started
 - [ ] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
   - Mode tabs for Staged, One-shot and Handoff, each with two or three sentences and one real example. The staged example shows its estimate lines.
@@ -55,7 +56,7 @@ From the maintainer's notes in the review doc, 2026-11-29:
 
 ## Open questions
 
-1. Does the beta.2 work (`4c0072b`) ship as plain `v0.7.0` (or `v0.7.0` with item 1 included)? Do release notes drop the beta exit criteria? (item 2)
+1. ~~Does the beta.2 work (`4c0072b`) ship as plain `v0.7.0` (or `v0.7.0` with item 1 included)? Do release notes drop the beta exit criteria?~~ Superseded 2026-11-30: `v0.7.0-beta.2` is published, so the question is what comes after it. Is the next release plain `v0.7.0`, with item 1 included? Is `v0.7.0-beta.2` the last beta? Do release notes drop the beta exit criteria? (item 2)
 2. Which example plans? Should I look in the v3 repo for recent plans written under the writing rules, with estimates? It needs to be attached to the session. (item 3)
 3. Should handoff prompts always pre-allow opening a PR, or only when the prompt says so? (item 1)
 4. Does "multiple blogs" mean several posts on one blog, which is what this checklist assumes? (item 4)
