@@ -59,3 +59,4 @@
 - [Epic checklists and handoff prompts](./epic_checklists/epic_checklists_step1_solution_assessment.md): a handoff prompt that lets any cycle resume in a new chat, and an epic checklist for work across several one-shot and staged cycles.
 - [Exploratory paper](./exploratory_paper/exploratory_paper_step1_solution_assessment.md)
 - [Merge acceptance](./merge_acceptance/merge_acceptance_step1_solution_assessment.md): the effort study counts a merge or release as acceptance, and the implementing agent records the fit judgment.
+- [Plan length guidance](./plan_length_guidance/plan_length_guidance_step1_solution_assessment.md): reading-time goals for Steps 1–2, a per-stage text budget for Step 3, metadata excluded.
