@@ -8,7 +8,7 @@ Extended estimates: enabled (no real alternatives or work units)
 
 **Cycle estimate: 0.15**
 
-Status: planning commit pending; next permitted action: commit this record, then write the checklist.
+Status: technically complete; next permitted action: the maintainer reviews the checklist. No epic item has started.
 
 ## Original request
 
@@ -71,7 +71,7 @@ None. `railspike-dev` keeps no concept inventory, and a coordination record adds
 - `railspike` `50a4a79` (`main`); `feat/v0.7.0-beta.2` at `4c0072b`
 - `rlspk.github.io` `189733b` (live)
 
-Planning commit: pending.
+Planning commit: `f16163d` (confirmed with Git before the checklist was written).
 
 ## Study history
 
@@ -79,9 +79,31 @@ Planning commit: pending.
 | --- | ---: | --- |
 | 2026-11-30 — Intake | 0.15 | One coordination document plus index and ledger rows. Exposed rater: I wrote the gap list and the proposal. Single Claude rater, R1/P2. |
 | 2026-11-30 — Execution entry | 0.15 | Reaffirmed. |
+| 2026-11-30 — Closeout (retrospective scope) | 0.15 | Delivered as scoped; not measured labor. Maintainer fit/acceptance pending. |
 
 ## Execution history
 
-- 2026-11-30: Record created before the checklist.
+- 2026-11-30: Record created before the checklist; planning commit `f16163d`.
+- 2026-11-30: Wrote `docs/plans/website_refresh_checklist.md` with four items, the decisions from the doc notes in the maintainer's words, four open questions and two later candidates. Added the ledger row.
+- 2026-11-30, addition: open question 4 (does "multiple blogs" mean several posts). It came from the doc notes, not from my earlier list of three.
+
+## Outcome
+
+The checklist exists and names the next item. It approves nothing; items 1–4 each need their own authorization. Open questions 1–3 from the proposal are recorded unanswered.
+
+## Verification
+
+- Passed: link check over the repository. No broken links in changed files; the 112 reported links are the existing historical baseline.
+- Passed: `git diff --check`.
+- Passed: scope check. Only the checklist, this record, its debug log, `docs/plans/README.md` and the ledger changed.
+- Inapplicable: runtime and site checks, since nothing outside `railspike-dev` changed.
+
+## Final review
+
+The diff has no duplicate records. Every item has an ID, a cycle name, a mode lean, an estimate and a pending link. The checklist cites the template's branch because the template is not on `main`.
+
+## Commit/merge/publication status
+
+Completion commit: pending at writing; its hash is reported in the handoff. Branch `feat/website-refresh-checklist` is local and unpushed. No PR, merge or publication.
 
 *— Claude · 2026-11-30 UTC · Model: claude-opus-5-5*

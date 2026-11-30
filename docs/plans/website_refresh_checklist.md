@@ -1,0 +1,66 @@
+# Website refresh checklist
+
+Coordination record for bringing railspike.dev up to date with Railspike as it now works, and for the two product changes the site will show. It is not a Railspike artifact and approves no implementation. Each item is its own Railspike cycle. Requested by Ilya Gulko on 2026-11-30 ("please begin"). Approver: Ilya Gulko; no delegation.
+
+Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-beta.2` (`4c0072b`), not yet on `main`. Written by the one-shot [website_refresh_checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md).
+
+## Resume here
+
+Next: item 1 `handoff_prompt_refinements` (staged), Step 1; waiting on open question 3, which Step 1 can settle. Item 3 can start in parallel at Step 2 once open question 2 is answered. Branch: none yet; each item creates its own. Product base `feat/v0.7.0-beta.2` at `4c0072b`; site base `rlspk.github.io` `main` at `189733b`. Last session: 2026-11-30.
+
+## Reuse inventory
+
+Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `railspike-dev` `dd45cb9`. Each item re-checks its own part before planning.
+
+- `rlspk.github.io/index.html`: the Formatted/Markdown tab component (`.views`, `.tablist` and its keyboard script) can carry mode tabs. The copy-button script, the four-step `.line` block and the `<details class="reveal">` toggle are reusable as they are.
+- `rlspk.github.io/slides/index.html`: a second plain HTML page with the same no-generator approach, a model for `blog/` pages.
+- `railspike` `RAILSPIKE.md` on `feat/v0.7.0-beta.2`: the Handoff prompts section and the labeled draft commit. The README mentions handoff prompts only in its file tree.
+- `railspike-dev/docs/maintainers/RELEASES.md`: the beta and pre-release policy that item 2 replaces.
+- `railspike` `README.md`: upgrade text that tells users how to pick a beta tag.
+- Example candidates: railspike-dev plans from after v0.6.1, such as `epic_checklists`, `plain_language_plans` and `homepage_uninstall_concealment`. v3 plans are probably better but not yet available in this session.
+
+## Items
+
+- [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`. Plans: pending.
+  - Status: not started
+- [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`. The exact version still needs explicit confirmation under `AGENTS.md`. Waits on item 1 and open question 1. Record: pending.
+  - Status: not started
+- [ ] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
+  - Mode tabs for Staged, One-shot and Handoff, each with two or three sentences and one real example. The staged example shows its estimate lines.
+  - A sentence on the commit at each approval.
+  - Fixes to the lines that are wrong: stability, submodule updates, the year count and the tool count.
+  - A current-release link.
+  - A link to the blog in place of the essay.
+
+  The Handoff tab waits on item 2 reaching `main`. The examples wait on open question 2. Plans: pending.
+  - Status: not started
+- [ ] **4. `blog_posts`** (one-shot; estimate 0.35): plain HTML pages under `blog/` on railspike.dev. Post 1 is the intro essay, refreshed: about two years of work, ~15 tools, "proven reliable" in place of "stable", debug mode kept. Post 2 covers concepts, shared implementation standards, plan length goals and epics. Lands with or before item 3 removes the essay from the homepage. Record: pending.
+  - Status: not started
+- MVP line: items 1–4.
+
+## Decisions so far
+
+From the maintainer's notes in the review doc, 2026-11-29:
+
+- The homepage should be "maximum information absorption material".
+- The essay moves to a blog: "maybe like a blog post in a new blog?" and "multiple blogs probably".
+- Examples: "we need examples of each, perhaps as a selector/tabbed interface". The staged example should include estimation numbers.
+- Debug mode may appear in public copy: "it's well tested enough now".
+- Wording on stability: "it's not stable, but it's proven quite reliably".
+- The commit sentence: "please make this sound really good".
+- Betas: "do away with the beta system and just have releases".
+- Handoff prompts: "keep working on them, especially shortening a bit maybe, and also pre-allowing things like clone repo and PR/push".
+- Handoff prompts on the site as a separate small piece: "yes, please".
+- No changelog: "i don't think we need the changelog yet".
+
+## Open questions
+
+1. Does the beta.2 work (`4c0072b`) ship as plain `v0.7.0` (or `v0.7.0` with item 1 included)? Do release notes drop the beta exit criteria? (item 2)
+2. Which example plans? Should I look in the v3 repo for recent plans written under the writing rules, with estimates? It needs to be attached to the session. (item 3)
+3. Should handoff prompts always pre-allow opening a PR, or only when the prompt says so? (item 1)
+4. Does "multiple blogs" mean several posts on one blog, which is what this checklist assumes? (item 4)
+
+## Later, not planned
+
+- A changelog or "what's new" page.
+- A longer reference page for features that aren't first-visit material, if the second blog post isn't enough.
