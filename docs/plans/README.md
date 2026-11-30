@@ -60,3 +60,4 @@
 - [Exploratory paper](./exploratory_paper/exploratory_paper_step1_solution_assessment.md)
 - [Merge acceptance](./merge_acceptance/merge_acceptance_step1_solution_assessment.md): the effort study counts a merge or release as acceptance, and the implementing agent records the fit judgment.
 - [Plan length guidance](./plan_length_guidance/plan_length_guidance_step1_solution_assessment.md): reading-time goals for Steps 1–2, a per-stage text budget for Step 3, metadata excluded.
+- [Debug log agent field](./debug_log_agent_field/debug_log_agent_field_one_shot.md): one-shot adding an attribution line to each new debug log entry.
