@@ -11,7 +11,7 @@ Plans, debug logs, research, maintainer records, and checks for [Railspike](http
 
 ## Working on Railspike
 
-Keep separate checkouts of `railspike-dev`, `railspike`, and (when needed) `rlspk.github.io`. Read the product's `RAILSPIKE.md` for its workflow. Railspike's own plans and debug logs belong here in `docs/plans/`, even when implementation edits the product or website checkout. Commit stage summaries here and record paired repository commits before continuing. Consuming projects still keep their own plans in their own `docs/plans/`.
+Keep separate checkouts of `railspike-dev`, `railspike`, and (when needed) `rlspk.github.io`. Read the product's `RAILSPIKE.md` for its workflow. Railspike's own plans and debug logs belong here in `docs/plans/`, even when implementation edits the product or website checkout. Commit stage summaries here and record paired repository commits before continuing. We develop in line: work merges to `main` in each repository when it is reasonably done, and releases are one-number tags. See [AGENTS.md](./AGENTS.md#development-style). Consuming projects still keep their own plans in their own `docs/plans/`.
 
 ## Checks
 

@@ -23,14 +23,14 @@ Ask which layer a sentence belongs to: should it hold even when no Railspike cyc
 2. **Project rule first.** Commit the `AGENTS.md` change in the consuming project on its own. It works with any Railspike version, and with none, so nothing needs to wait for it.
    - Commit message: `AGENTS.md: fix tests that fail on the base commit`
    - Keep it to the rule plus project-specific commands. Don't copy Railspike workflow text into it.
-3. **Product change on a branch.** In a separate `railspike` checkout, branch (for example `feat/fix-baseline-failures`) and edit the instruction files. For the worked example, the current text only asks agents to *identify* baseline failures:
+3. **Product change.** In a separate `railspike` checkout, edit the instruction files on `main`, or on a short branch (for example `feat/fix-baseline-failures`) that merges to `main` when the work is reasonably done. For the worked example, the current text only asks agents to *identify* baseline failures:
    - `docs/workflow/implementation_standards.md`: "identifying reproduced baseline failures"
    - `docs/workflow/step4_implementation_after.md`, item 7: "Identify reproduced baseline failures."
 
    Change those into the checkpoint, and touch the matching concept entry if one exists. Run the product checks from the [README](../../README.md#checks) (`check-markdown-links.py ../railspike`, `check-railspike-git-workflow.sh ../railspike`, `git diff --check`).
 4. **Record the pairing here.** Commit the stage summary in `railspike-dev` with both commit IDs: the project's `AGENTS.md` commit and the product commit (repository + full SHA each). The [CONTRIBUTING](../../CONTRIBUTING.md) rule "record paired commit IDs" means this.
-5. **Release, only if asked.** Publishing a beta follows [RELEASES.md](./RELEASES.md). Propose an exact version and stop for confirmation before tagging.
-6. **Update the project's installation.** Once the product revision exists (merged, or a named tag), update `docs/railspike` in the consuming project using the product README's update procedure for its installation type (copy or submodule). Commit that update separately from the `AGENTS.md` commit. For a submodule it's just the pointer change, e.g. `Update Railspike to <tag or short SHA>`.
+5. **Release, only if asked.** Publishing a release follows [RELEASES.md](./RELEASES.md). Propose an exact version and stop for confirmation before tagging.
+6. **Update the project's installation.** Once the product revision is on `main` (or a named tag exists), update `docs/railspike` in the consuming project using the product README's update procedure for its installation type (copy or submodule). Commit that update separately from the `AGENTS.md` commit. For a submodule it's just the pointer change, e.g. `Update Railspike to <tag or short SHA>`.
 7. **Close out here.** Add the installation-update commit to the summary. List the projects that haven't been updated yet as pending, not done.
 
 ## Commits at a glance
@@ -39,7 +39,7 @@ Ask which layer a sentence belongs to: should it hold even when no Railspike cyc
 | --- | --- | --- |
 | `railspike-dev` | Step docs (one per approved step) | As each step is approved |
 | Consuming project | `AGENTS.md` rule | Step 2 above, any time after approval |
-| `railspike` | Instruction checkpoint (branch) | Step 3 above |
+| `railspike` | Instruction checkpoint (on `main`) | Step 3 above |
 | `railspike-dev` | Stage summary with paired SHAs | After each product/project commit |
 | Consuming project | Railspike installation update | After the product revision exists |
 
