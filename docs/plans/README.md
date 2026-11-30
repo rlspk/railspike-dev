@@ -55,3 +55,5 @@
 - [Durable plans and handoffs](./durable_handoffs/durable_handoffs_step1_solution_assessment.md): evidence-backed article and three-case appendix.
 
 - [Plain-language plans](./plain_language_plans/plain_language_plans_step1_solution_assessment.md): one shared writing rule in `RAILSPIKE.md`, linked from every artifact instruction, replacing the "verbose" guardrails.
+
+- [Website refresh checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md): one-shot that writes the [website refresh epic checklist](./website_refresh_checklist.md) for railspike.dev, the beta-free release and handoff prompt refinements.
