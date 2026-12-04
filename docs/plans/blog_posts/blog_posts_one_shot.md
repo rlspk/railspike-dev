@@ -7,7 +7,7 @@ Extended estimates: enabled.
 
 **Cycle estimate: 0.35**
 
-Status: planned; next permitted action: draft both posts and share them for review.
+Status: both posts drafted and audited; next permitted action: post them once the maintainer approves the text.
 
 ## Original request
 
@@ -62,11 +62,12 @@ None. Railspike's concepts are the subject of post 2, not changed by it.
 - Runtime, release and site checks: inapplicable, no code changes.
 
 Starting revisions: `railspike-dev` `c1db2b8`, product `62b3c94`, site `189733b`, v3 `62928f6`.
-Planning commit: pending.
+Planning commit: `eea1ef1`.
 
 ## Dated execution history
 
-- 2026-12-04: record written.
+- 2026-12-04: record written; planning commit `eea1ef1` pushed to `main`.
+- 2026-12-04: drafted both posts and ran the ai-writing-audit skill on them. Post 1 keeps the maintainer's text except the listed fixes. The audit changed post 2: a question-and-answer opener and a "differ / don't differ" pair rewritten, and four unsupported claims removed (what the old one-page rule did, that plans now read faster, that Resume here is the most useful part, what plans used to describe). Drafts shared in chat for review; nothing posted.
 
 ## Study history
 
