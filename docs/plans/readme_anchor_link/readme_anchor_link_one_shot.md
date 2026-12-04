@@ -5,7 +5,7 @@ Extended estimates: enabled
 
 **Cycle estimate: 0.05**
 
-Status: planned; next permitted action: edit the one link.
+Status: complete, on `railspike-dev` `main`; next permitted action: none for this cycle.
 
 ## Original request
 
@@ -45,8 +45,35 @@ Confirm the heading in a fresh product clone at `main`; host link check; diff re
 
 `railspike-dev` `main` at `ea13ac3` plus the open-question commit; product `main` at `62b3c94`. In-line, no branch.
 
+Planning commit: `1aa7b5f` (confirmed before the link edit).
+
+## Dated execution history
+
+- 2026-12-04: confirmed `## Installation checks` in product `main` `README.md` (`62b3c94`), then replaced the link target. Noted `host_link_repair`'s discovery line with this outcome.
+
 ## Study history
 
 - Intake 2026-12-04, **0.05**, single exposed Claude rater, R1/P2. Exposed to the one-link discovery and the product heading. Execution entry: reaffirmed at the planning commit, 0.05.
+- Closeout 2026-12-04, P3: **Retrospective scope assessment: 0.05.** Fit judgment (implementing Claude agent): comfortable for one cycle. Acceptance: on `main` in line, no merge; the acceptance rule has no in-line case.
+
+## Outcome
+
+The link now opens the product README's "Installation checks" section on GitHub. Limitation: a `main` URL breaks if the heading is renamed ("for now").
+
+## Verification
+
+- Passed: `## Installation checks` is in product `main` `README.md` (fresh clone at `62b3c94`).
+- Passed: `python3 scripts/check-markdown-links.py .` reports no broken local links.
+- Passed: the word diff of the checklist shows only the link target changed.
+- Passed: `git diff --check`.
+- Inapplicable: runtime, website, deployment, release.
+
+## Final review
+
+One link target in one plan file, plus this cycle's records. Within the authorized files. No concepts touched.
+
+## Commit/merge/publication status
+
+Planning `1aa7b5f`; completion commit on `main`, pushed. No tag or release.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
