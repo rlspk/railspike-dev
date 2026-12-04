@@ -75,3 +75,4 @@
 - [Host link repair](./host_link_repair/host_link_repair_one_shot.md): one-shot pointing the 112 broken repository links at GitHub.
 - [README anchor link](./readme_anchor_link/readme_anchor_link_one_shot.md): one-shot pointing the installation-checks link at the product README on GitHub.
 - [Release without betas](./release_without_betas/release_without_betas_one_shot.md): website refresh item 2; prepares `v1`, the first one-number release.
+- [Homepage modes](./homepage_modes/homepage_modes_step2_feature_description.md): website refresh item 3; mode tabs with real v3 examples on railspike.dev.

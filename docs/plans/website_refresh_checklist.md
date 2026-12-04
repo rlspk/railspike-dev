@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 3 `homepage_modes` at Step 2. Its Handoff tab is unblocked now that `v1` is out; its examples need the v3 repository attached. Item 4 can start any time. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 3 `homepage_modes` at Step 3; Step 2 approved 2026-12-04 and a mockup requested. Examples come from v3 (`gulkily/v3`, public). Item 4 can start any time once authorized as a one-shot; it should land before item 3 removes the essay. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
@@ -35,8 +35,8 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
   - A current-release link.
   - A link to the blog in place of the essay.
 
-  The Handoff tab waits on item 2 reaching `main`. The examples wait on open question 2. Plans: pending.
-  - Status: not started
+  The Handoff tab waits on item 2 reaching `main`. The examples wait on open question 2. Plans: [Step 2](./homepage_modes/homepage_modes_step2_feature_description.md).
+  - Status: Step 2 approved 2026-12-04; maintainer asked for a mockup next
 - [ ] **4. `blog_posts`** (one-shot; estimate 0.35): plain HTML pages under `blog/` on railspike.dev. Post 1 is the intro essay, refreshed: about two years of work, ~15 tools, "proven reliable" in place of "stable", debug mode kept. Post 2 covers concepts, shared implementation standards, plan length goals and epics. Lands with or before item 3 removes the essay from the homepage. Record: pending.
   - Status: not started
 - MVP line: items 1–4.
