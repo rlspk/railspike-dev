@@ -63,18 +63,18 @@ Planning commits (railspike-dev `main`): Step 1 `9998351`, Step 2 `ec4f632`, Ste
   - Passed: the README example matches the template; lines 4–5 are identical and lines 1–3 are the placeholders filled in.
   - Passed: product link check (19 files), git workflow fixture, `git diff --check` in both repositories.
   - Passed: host link check shows no broken link in `docs/concepts/` or in this cycle's records. The whole-repository host check fails with 112 links, all from before this cycle (112 before and after this edit; 136 on `24581a4`). See Enhancement Requests.
-  - **Pending: the replay.** The maintainer pastes this cycle's prompt (in the handoff) into a new chat and reports whether it reached the next action without asking about allowed actions.
+  - Passed: the replay (reported by the maintainer 2026-12-04). A new chat given this cycle's prompt reached the next action without asking about allowed actions.
   - Inapplicable: runtime, website, deployment, release.
-- Notes: none beyond the pending replay.
+- Notes: none.
 - Estimate details: original scope unchanged; no revisions.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
 
 ## Closeout and study outcome
 
-- Delivered scope v1 (Option B) in product `67865af`, `918c2cf`, `62b3c94` on `main`, and this repository's summaries and concept update. Technically complete except the pending replay.
+- Delivered scope v1 (Option B) in product `67865af`, `918c2cf`, `62b3c94` on `main`, and this repository's summaries and concept update. Complete; the replay passed 2026-12-04.
 - Corrections versus new requests: none in scope. One new request, below.
-- Unverified: the replay; how agents format prompts under the template in later cycles.
+- Unverified: how agents format prompts under the template in later cycles.
 - 2026-12-04T08:40Z, `railspike-effort` / `railspike/handoff_prompt_refinements`, Step 4 closeout, P3. Entry projection 0.35 kept. **Retrospective scope assessment: 0.30**, single exposed Claude rater; stage retrospectives 0.10/0.10/0.10, non-additive. **Fit judgment (implementing Claude agent): comfortable for one cycle.** **Acceptance: on product `main` through in-line commits, no merge.** The acceptance rule names a merge or a release, and has no case for in-line work, so this is recorded as is rather than as accepted.
 
 ## Enhancement Requests
