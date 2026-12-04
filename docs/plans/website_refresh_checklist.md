@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 3 `homepage_modes` at Step 2. Its Handoff tab is unblocked now that `v1` is out; its examples need the v3 repository attached. Item 4 can start any time. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Item 1's replay passed 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 3 `homepage_modes` at Step 2. Its Handoff tab is unblocked now that `v1` is out; its examples need the v3 repository attached. Item 4 can start any time. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
