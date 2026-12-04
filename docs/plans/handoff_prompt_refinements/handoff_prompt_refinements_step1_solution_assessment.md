@@ -1,9 +1,9 @@
 > **Feature plan:** [Step 1](./handoff_prompt_refinements_step1_solution_assessment.md) · [Step 2](./handoff_prompt_refinements_step2_feature_description.md) · [Step 3](./handoff_prompt_refinements_step3_development_plan.md) · [Step 4](./handoff_prompt_refinements_step4_implementation_summary.md)
 
 Debug mode: enabled (host marker present at intake).
-Effort study: `railspike-effort` / `railspike/handoff_prompt_refinements`; [standing enrollment and ledger](../research/effort_estimation/collection.md).
+Effort study: `railspike-effort` / `railspike/handoff_prompt_refinements`; [standing enrollment and ledger](../../research/effort_estimation/collection.md).
 Extended estimates: enabled.
-Epic: item 1 of the [website refresh checklist](./website_refresh_checklist.md).
+Epic: item 1 of the [website refresh checklist](../website_refresh_checklist.md).
 
 **Cycle estimate: 0.35**
 
@@ -19,7 +19,7 @@ Please next step.
 
 ## Problem
 
-The [Handoff prompts](../../../railspike/RAILSPIKE.md#handoff-prompts) rule asks for nine items and forbids a PR, so prompts run long and the new chat must stop to ask for routine actions. Only `RAILSPIKE.md`, Step 1 and the epic rules mention them.
+The [Handoff prompts](../../../../railspike/RAILSPIKE.md#handoff-prompts) rule asks for nine items and forbids a PR, so prompts run long and the new chat must stop to ask for routine actions. Only `RAILSPIKE.md`, Step 1 and the epic rules mention them.
 
 ## Option A — Shorten the rule in place
 
@@ -67,9 +67,9 @@ Option B. It shortens prompts through a fixed template and puts them at every ha
 
 ## Concepts touched
 
-- [Handoff prompt](../concepts/planning.md#handoff-prompt): changed (allowed actions, template).
-- [Approval and scope boundary](../concepts/planning.md#approval-and-scope-boundary): changed (a handoff request now allows a PR).
-- Option C only: [Planning record](../concepts/planning.md#planning-record) changed (new resume line).
+- [Handoff prompt](../../concepts/planning.md#handoff-prompt): changed (allowed actions, template).
+- [Approval and scope boundary](../../concepts/planning.md#approval-and-scope-boundary): changed (a handoff request now allows a PR).
+- Option C only: [Planning record](../../concepts/planning.md#planning-record) changed (new resume line).
 
 ## Effort snapshot
 

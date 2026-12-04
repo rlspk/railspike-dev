@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 1 `handoff_prompt_refinements` (staged), Step 1 drafted, waiting on `Approved Step 1`; it also proposes an answer to open question 3. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-11-30.
+Next: item 1 `handoff_prompt_refinements` (staged), Step 2; Step 1 was approved on 2026-12-04 with Option B. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
@@ -21,8 +21,8 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
 
 ## Items
 
-- [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`, now `railspike` `main` (2026-11-30). Plans: [Step 1](./handoff_prompt_refinements_step1_solution_assessment.md) (draft).
-  - Status: Step 1 drafted 2026-11-30, recommends Option B at 0.35; approval pending
+- [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`, now `railspike` `main` (2026-11-30). Plans: [Step 1](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md).
+  - Status: Step 1 approved 2026-12-04 (Option B, 0.35, PR allowed by default); Step 2 next
 - [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`. The exact version still needs explicit confirmation under `AGENTS.md`. Waits on item 1 and open question 1. Record: pending.
   - Update 2026-11-30: `v0.7.0-beta.2` was published as a pre-release on 2026-11-24, and its work is on `main`. Item 2 is now the first plain release after it. Stable Latest is still `v0.6.1`.
   - Update 2026-11-30: the maintainer switched the project to in-line development with "a simple 1-number version number". The `RELEASES.md` and `AGENTS.md` part is done in `railspike-dev` `main`. Left: the product README upgrade text, which still describes beta tags, and the first one-number release.
@@ -65,7 +65,7 @@ From the maintainer, 2026-11-30:
 
 1. ~~Does the beta.2 work (`4c0072b`) ship as plain `v0.7.0` (or `v0.7.0` with item 1 included)? Do release notes drop the beta exit criteria?~~ Superseded 2026-11-30: `v0.7.0-beta.2` is published, so the question is what comes after it. ~~Is the next release plain `v0.7.0`, with item 1 included? Is `v0.7.0-beta.2` the last beta? Do release notes drop the beta exit criteria?~~ Answered 2026-11-30: no more betas; releases use one number. Still open: the first number (`v1`, or `v8` to continue from 0.7). (item 2)
 2. ~~Which example plans? Should I look in the v3 repo for recent plans written under the writing rules, with estimates? It needs to be attached to the session.~~ Answered 2026-11-30: "yes, anywhere railspike is used, probably v3, where it is used most." (item 3)
-3. Should handoff prompts always pre-allow opening a PR, or only when the prompt says so? (item 1) Item 1 Step 1 recommends a PR by default, which the user can delete from a prompt; settled when Step 1 is approved.
+3. Should handoff prompts always pre-allow opening a PR, or only when the prompt says so? (item 1) Answered 2026-12-04 by approving item 1 Step 1: every handoff prompt allows a PR by default, and the user can delete it from a prompt.
 4. ~~Does "multiple blogs" mean several posts on one blog, which is what this checklist assumes?~~ Answered 2026-11-30: "it means multiple blog posts." (item 4)
 
 ## Later, not planned
