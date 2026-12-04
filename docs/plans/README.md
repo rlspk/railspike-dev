@@ -71,3 +71,5 @@
 - [Website refresh checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md): one-shot that writes the [website refresh epic checklist](./website_refresh_checklist.md) for railspike.dev, the beta-free release and handoff prompt refinements.
 
 - [Handoff prompt refinements](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md): epic item 1; shorter handoff prompts that allow a PR, and prompts at every handoff point. built on product `main`; replay pending.
+
+- [Host link repair](./host_link_repair/host_link_repair_one_shot.md): one-shot pointing the 112 broken repository links at GitHub.
