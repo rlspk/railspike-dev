@@ -70,4 +70,4 @@
 
 - [Website refresh checklist](./website_refresh_checklist/website_refresh_checklist_one_shot.md): one-shot that writes the [website refresh epic checklist](./website_refresh_checklist.md) for railspike.dev, the beta-free release and handoff prompt refinements.
 
-- [Handoff prompt refinements](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md): epic item 1; shorter handoff prompts that allow a PR, and prompts at every handoff point. Step 1 approved (Option B).
+- [Handoff prompt refinements](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md): epic item 1; shorter handoff prompts that allow a PR, and prompts at every handoff point. Steps 1–2 approved (Option B).

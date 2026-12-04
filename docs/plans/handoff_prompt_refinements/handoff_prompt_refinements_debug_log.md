@@ -17,3 +17,20 @@ Inapplicable instructions
 Uncertain assessments
 - The epic checklist lives on an unmerged branch, while the item's plans should link back to it and to concept entries that exist only on `main`. `epic_checklist.md` doesn't say which branch an item's plans start from when the checklist isn't on `main` yet. Draft links assume a base with both.
 - The intake estimate came from the checklist, written by another cycle. The effort rules don't say whether an epic item's estimate counts as that item's intake. Recorded it as intake with exposure disclosed.
+
+## 2026-12-04T08:00Z — Step 2
+*— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+Necessary/useful instructions
+- `RAILSPIKE.md`, approval commit gate: organizing into the folder and committing approved Step 1 before drafting kept the unapproved Step 2 out of `9998351`. Retain.
+- `docs/workflow/step2_feature_description.md`, documentation-only scope must name allowed files: listing the product files exposed that the PR ban may sit in more than one sentence, which became a risk. Retain.
+
+Redundant/unnecessary instructions
+- No supported findings.
+
+Inapplicable instructions
+- `RAILSPIKE.md`, directory rule "create the host feature branch" at the first approval: the host's `AGENTS.md` now develops in line, so the approval commit went on `main`. The product rule has no in-line host case.
+- `docs/workflow/step2_feature_description.md`, Known user or environment: no user or environment was named.
+
+Uncertain assessments
+- The host `AGENTS.md` still held a semver and beta-series paragraph after the Nov 30 rewrite; found on reload and removed in `d48a878`. Nothing in the rewrite flow prompted a search for leftovers.
