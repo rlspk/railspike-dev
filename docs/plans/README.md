@@ -73,3 +73,4 @@
 - [Handoff prompt refinements](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md): epic item 1; shorter handoff prompts that allow a PR, and prompts at every handoff point. built on product `main`; replay pending.
 
 - [Host link repair](./host_link_repair/host_link_repair_one_shot.md): one-shot pointing the 112 broken repository links at GitHub.
+- [README anchor link](./readme_anchor_link/readme_anchor_link_one_shot.md): one-shot pointing the installation-checks link at the product README on GitHub.
