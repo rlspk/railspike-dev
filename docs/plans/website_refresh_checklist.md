@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 2 `release_without_betas` can release item 1 as `v1` (open question 1, answered 2026-12-04); creating the tag still needs explicit confirmation under `AGENTS.md`. Item 1's replay passed 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 2 `release_without_betas` has `v1` prepared on product `62b3c94`; creating the tag waits on the maintainer's explicit confirmation under `AGENTS.md`. Item 1's replay passed 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
@@ -23,11 +23,11 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
 
 - [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`, now `railspike` `main` (2026-11-30). Plans: [Step 1](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md).
   - Status: built and on product `main` 2026-12-04 (`67865af`, `918c2cf`, `62b3c94`); replay passed 2026-12-04; not released (item 2)
-- [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`, numbered `v1`. Creating the tag still needs explicit confirmation under `AGENTS.md`. Record: pending.
+- [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`, numbered `v1`. Creating the tag still needs explicit confirmation under `AGENTS.md`. Record: [one-shot](./release_without_betas/release_without_betas_one_shot.md).
   - Update 2026-11-30: `v0.7.0-beta.2` was published as a pre-release on 2026-11-24, and its work is on `main`. Item 2 is now the first plain release after it. Stable Latest is still `v0.6.1`.
   - Update 2026-11-30: the maintainer switched the project to in-line development with "a simple 1-number version number". The `RELEASES.md` and `AGENTS.md` part is done in `railspike-dev` `main`. Left: the product README upgrade text, which still describes beta tags, and the first one-number release.
   - Update 2026-12-04: the README upgrade text was already done on product `main` in `f03e312` ("Releases use one number, such as `v1`"), before item 1 started. Left: the first one-number release.
-  - Status: partly done (release policy and README text); release pending
+  - Status: `v1` prepared 2026-12-04 (candidate `62b3c94` verified, [notes](../maintainers/releases/v1.md)); tag and release wait on explicit confirmation
 - [ ] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
   - Mode tabs for Staged, One-shot and Handoff, each with two or three sentences and one real example. The staged example shows its estimate lines.
   - A sentence on the commit at each approval.
