@@ -30,3 +30,22 @@ Planning commits (railspike-dev `main`): Step 1 `9998351`, Step 2 `ec4f632`, Ste
 - Estimate details: original scope unchanged; no revisions.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+## Stage 2 - Handoff points
+
+**Original estimate: 0.10**
+
+**Retrospective stage-work assessment: 0.10**
+
+- Changes (product `918c2cf`):
+  - One link sentence each: `docs/workflow/step2_feature_description.md` (`## Next`), `step3_development_plan_after.md` (`## Next`), `step4_implementation_after.md` (review handoff), `one_shot.md` (closeout paragraph).
+  - `docs/failure-modes.md`: the stale-branch signal now says the next action needs an approval the record lacks, since prompts no longer carry approvals. Recovery unchanged.
+  - Step 1 and `epic_checklist.md` already linked the rule and read correctly; unchanged.
+- Verification:
+  - Passed: six handoff points link `#handoff-prompts` (Step 1, Step 2, Step 3 After, Step 4 After, one-shot, epic checklist), plus the rule and the failure entry.
+  - Passed: product link check (19 files), git workflow fixture, `git diff --check`.
+  - Inapplicable: runtime, website, deployment, release.
+- Notes: none.
+- Estimate details: original scope unchanged; no revisions.
+
+*— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
