@@ -6,7 +6,7 @@ Epic: item 2 of the [website refresh checklist](../website_refresh_checklist.md)
 
 **Cycle estimate: 0.30**
 
-Status: prepared; next permitted action: none until the maintainer explicitly confirms creating tag `v1` on product `62b3c94`.
+Status: confirmed, awaiting publication; next permitted action: the maintainer tags and publishes `v1` locally, then Claude verifies the readback and writes the publication record.
 
 ## Original request
 
@@ -50,6 +50,8 @@ Product `main` `62b3c94816a284c2dd10df61afcdfe85416c5d36`; `railspike-dev` `main
 ## Dated execution history
 
 - 2026-12-04: candidate verified on product `main` `62b3c94` (clean checkout, equal to `origin/main`). Product links pass (19 files); Git workflow fixture passes; whitespace check from `v0.7.0-beta.2` passes; no `v1` tag on the remote. Nine product files changed since `v0.7.0-beta.2`. Notes written. Stopped for version confirmation.
+- 2026-12-04: the maintainer confirmed "Confirm v1" (tag `v1` on product `main` `62b3c94`, release marked Latest), in answer to the exact proposal. This lifts the session prompt's "no tags, releases" for this publication only.
+- 2026-12-04: re-checked `origin/main` = `62b3c94` and no remote `v1`. Created the unsigned annotated tag locally (object `39493eebd203f08b60b8196e6a3ab468a3c167a5`, type `tag`, peeled `62b3c94`). The push was refused by the session's git proxy with HTTP 403, twice, as for `v0.7.0-beta.2`. Not routed around. Handed to the maintainer to tag and publish locally; the local Claude tag was never published.
 
 ## Study history
 
@@ -57,6 +59,6 @@ Product `main` `62b3c94816a284c2dd10df61afcdfe85416c5d36`; `railspike-dev` `main
 
 ## Commit/merge/publication status
 
-Notes and record on `railspike-dev` `main`. No tag, no release.
+Notes and record on `railspike-dev` `main`. `v1` confirmed; tag push blocked from this session (403); no remote tag or release yet.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*

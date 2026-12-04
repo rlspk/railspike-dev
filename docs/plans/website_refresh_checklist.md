@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 2 `release_without_betas` has `v1` prepared on product `62b3c94`; creating the tag waits on the maintainer's explicit confirmation under `AGENTS.md`. Item 1's replay passed 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 2 `release_without_betas` has `v1` prepared on product `62b3c94`; `v1` was confirmed 2026-12-04, but the session could not push the tag (403), so the maintainer publishes it locally; Claude then verifies and records it. Item 3 can start in parallel once the v3 repository is attached. Item 1's replay passed 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
@@ -27,7 +27,7 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
   - Update 2026-11-30: `v0.7.0-beta.2` was published as a pre-release on 2026-11-24, and its work is on `main`. Item 2 is now the first plain release after it. Stable Latest is still `v0.6.1`.
   - Update 2026-11-30: the maintainer switched the project to in-line development with "a simple 1-number version number". The `RELEASES.md` and `AGENTS.md` part is done in `railspike-dev` `main`. Left: the product README upgrade text, which still describes beta tags, and the first one-number release.
   - Update 2026-12-04: the README upgrade text was already done on product `main` in `f03e312` ("Releases use one number, such as `v1`"), before item 1 started. Left: the first one-number release.
-  - Status: `v1` prepared 2026-12-04 (candidate `62b3c94` verified, [notes](../maintainers/releases/v1.md)); tag and release wait on explicit confirmation
+  - Status: `v1` prepared 2026-12-04 (candidate `62b3c94` verified, [notes](../maintainers/releases/v1.md)); `v1` confirmed 2026-12-04; tag push blocked from Claude's session (403), maintainer to publish locally
 - [ ] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
   - Mode tabs for Staged, One-shot and Handoff, each with two or three sentences and one real example. The staged example shows its estimate lines.
   - A sentence on the commit at each approval.
