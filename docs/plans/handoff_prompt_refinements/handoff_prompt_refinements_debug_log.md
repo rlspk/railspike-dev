@@ -50,3 +50,21 @@ Inapplicable instructions
 
 Uncertain assessments
 - The replay needs the maintainer to paste a prompt into a new chat. The workflow has no rule for a check that only the maintainer can run, so Stage 3 marks it pending until reported.
+
+## 2026-12-04T08:45Z — Step 4
+*— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+Necessary/useful instructions
+- `docs/workflow/step4_implementation_do.md`, stage boundary protocol: one product commit and one summary commit per stage kept each stage's evidence next to its product hash. Retain.
+- Step 3's README/template comparison: diffing the example against the rule showed both share their last two lines exactly. Retain.
+
+Redundant/unnecessary instructions
+- No supported findings.
+
+Inapplicable instructions
+- `docs/workflow/step4_implementation_before.md`, "Establish the product feature branch before product edits": the host develops in line, so product edits went on `main`. The product has no in-line case.
+- `docs/workflow/step4_implementation_after.md`, acceptance "only from a merge into the host's main branch or a published release": in-line work reaches `main` without a merge. Recorded as on `main`, not as accepted.
+
+Uncertain assessments
+- The whole-repository host link check fails with 112 old links. The maintainer's standing rule is to fix failures we find that predate our changes, but these sit outside the approved files and need a format choice, so they were logged and asked about rather than fixed.
+- The replay can only be run by the maintainer; the cycle reports it pending.

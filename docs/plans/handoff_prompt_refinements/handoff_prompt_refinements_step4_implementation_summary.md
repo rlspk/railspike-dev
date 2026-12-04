@@ -49,3 +49,34 @@ Planning commits (railspike-dev `main`): Step 1 `9998351`, Step 2 `ec4f632`, Ste
 - Estimate details: original scope unchanged; no revisions.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+## Stage 3 - README example, concepts and replay
+
+**Original estimate: 0.10**
+
+**Retrospective stage-work assessment: 0.10**
+
+- Changes:
+  - Product `62b3c94`: `README.md` Quick start gains "4. Continue in a new chat" with the template filled in (`dark_mode` example) and how to delete the PR words.
+  - Host (this commit): `docs/concepts/planning.md`, Handoff prompt entry (eight-line template, fixed allowed line, approvals from the record, every handoff point, README link) and Approval and scope boundary principle (the prompt allows clone, branch push and a PR, never a merge or a push to `main`, unless `AGENTS.md` changes it).
+- Verification:
+  - Passed: the README example matches the template; lines 4–5 are identical and lines 1–3 are the placeholders filled in.
+  - Passed: product link check (19 files), git workflow fixture, `git diff --check` in both repositories.
+  - Passed: host link check shows no broken link in `docs/concepts/` or in this cycle's records. The whole-repository host check fails with 112 links, all from before this cycle (112 before and after this edit; 136 on `24581a4`). See Enhancement Requests.
+  - **Pending: the replay.** The maintainer pastes this cycle's prompt (in the handoff) into a new chat and reports whether it reached the next action without asking about allowed actions.
+  - Inapplicable: runtime, website, deployment, release.
+- Notes: none beyond the pending replay.
+- Estimate details: original scope unchanged; no revisions.
+
+*— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+## Closeout and study outcome
+
+- Delivered scope v1 (Option B) in product `67865af`, `918c2cf`, `62b3c94` on `main`, and this repository's summaries and concept update. Technically complete except the pending replay.
+- Corrections versus new requests: none in scope. One new request, below.
+- Unverified: the replay; how agents format prompts under the template in later cycles.
+- 2026-12-04T08:40Z, `railspike-effort` / `railspike/handoff_prompt_refinements`, Step 4 closeout, P3. Entry projection 0.35 kept. **Retrospective scope assessment: 0.30**, single exposed Claude rater; stage retrospectives 0.10/0.10/0.10, non-additive. **Fit judgment (implementing Claude agent): comfortable for one cycle.** **Acceptance: on product `main` through in-line commits, no merge.** The acceptance rule names a merge or a release, and has no case for in-line work, so this is recorded as is rather than as accepted.
+
+## Enhancement Requests
+
+- Request (found 2026-12-04 by the Stage 3 host link check): fix the 112 broken links in `railspike-dev` that predate this cycle. 91 are in `docs/research/railspike_paper/evidence.md` and 12 in `docs/research/effort_estimation/report.md`; most point at v3 plans or files on the maintainer's machine. Disposition: outside this cycle's approved files, and the fix needs a choice between GitHub URLs and plain text. Approval status: asked 2026-12-04, pending. Outcome: none yet.

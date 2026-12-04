@@ -10,7 +10,7 @@
 
 **Purpose:** keep implementation within the work the user authorized.
 
-**Operational principle:** approving a staged plan authorizes its bounded approval commit and the next prescribed step after commit verification (or a recorded explicit no-commit override); a bounded one-shot request permits execution within its recorded authority. If implementation requires expanded scope, the agent records the discovery and seeks the required renewed approval before dependent work. Updating a concept description does not authorize changing behavior. A handoff prompt request also authorizes committing and pushing the cycle's plans to its feature branch, with unapproved drafts in a separate commit labeled "draft, not approved"; it never approves a step.
+**Operational principle:** approving a staged plan authorizes its bounded approval commit and the next prescribed step after commit verification (or a recorded explicit no-commit override); a bounded one-shot request permits execution within its recorded authority. If implementation requires expanded scope, the agent records the discovery and seeks the required renewed approval before dependent work. Updating a concept description does not authorize changing behavior. A handoff prompt request also authorizes committing and pushing the cycle's plans to its branch, with unapproved drafts in a separate commit labeled "draft, not approved"; it never approves a step. The prompt itself allows the new chat to clone, push that branch and open a PR, but not to merge or push `main`, unless the host's `AGENTS.md` changes that line.
 
 **Where it lives:** [mode selection](../../../railspike/RAILSPIKE.md#choose-the-execution-mode), [enhancement requests](../../../railspike/RAILSPIKE.md#enhancement-requests), and [one-shot scope changes](../../../railspike/docs/workflow/one_shot.md#resumption-and-scope-changes), and [handoff prompts](../../../railspike/RAILSPIKE.md#handoff-prompts).
 
@@ -26,6 +26,6 @@
 
 **Purpose:** carry a cycle or epic into a new chat without a long chat.
 
-**Operational principle:** on request, the agent pushes the plans and gives one code block naming the branch, plan path, step and recorded approvals. The new chat restores state from the pushed record, which wins over the prompt.
+**Operational principle:** on request, the agent pushes the plans and gives one code block of at most eight lines: repository, branch, record path, next action, and a fixed line allowing clone, branch push and a PR (never a merge or a push to `main`). Approvals stay out of the prompt; the new chat reads them from the pushed record, which wins. The user may delete the PR words, and a host's `AGENTS.md` may change the line. Every step handoff, the one-shot closeout and the epic checklist's Resume here point to it.
 
-**Where it lives:** [handoff prompts](../../../railspike/RAILSPIKE.md#handoff-prompts), [resume failure case](../../../railspike/docs/failure-modes.md#a-handoff-prompt-points-at-a-missing-or-stale-branch).
+**Where it lives:** [handoff prompts](../../../railspike/RAILSPIKE.md#handoff-prompts), [README example](../../../railspike/README.md#4-continue-in-a-new-chat), [resume failure case](../../../railspike/docs/failure-modes.md#a-handoff-prompt-points-at-a-missing-or-stale-branch).
