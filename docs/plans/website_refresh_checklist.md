@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 1 `handoff_prompt_refinements` (staged), Step 3; Steps 1 and 2 were approved on 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 1 `handoff_prompt_refinements` (staged), Step 4 Stage 1; Steps 1–3 were approved on 2026-12-04. Item 3 can start in parallel at Step 2; open question 2 is answered, but the v3 repository still needs to be attached. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `f09445c`, which has the same tree as `v0.7.0-beta.2` (`4c0072b`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
 
 ## Reuse inventory
 
@@ -22,7 +22,7 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
 ## Items
 
 - [ ] **1. `handoff_prompt_refinements`** (staged; estimate 0.35): shorter handoff prompts. They pre-allow cloning the repository, pushing the feature branch and opening a PR. They never allow a merge or a push to `main`. Fill in the places that still lack handoff prompts, starting with the README. Built on `feat/v0.7.0-beta.2`, now `railspike` `main` (2026-11-30). Plans: [Step 1](./handoff_prompt_refinements/handoff_prompt_refinements_step1_solution_assessment.md).
-  - Status: Steps 1–2 approved 2026-12-04 (Option B, 0.35, PR allowed by default); Step 3 next
+  - Status: Steps 1–3 approved 2026-12-04 (Option B, 0.35, PR allowed by default); Step 4 next
 - [ ] **2. `release_without_betas`** (one-shot; estimate 0.30): replace the beta and pre-release policy in `RELEASES.md` with plain releases. Update the README upgrade text to match. Ship the beta.2 work plus item 1 as one release on `main`. The exact version still needs explicit confirmation under `AGENTS.md`. Waits on item 1 and open question 1. Record: pending.
   - Update 2026-11-30: `v0.7.0-beta.2` was published as a pre-release on 2026-11-24, and its work is on `main`. Item 2 is now the first plain release after it. Stable Latest is still `v0.6.1`.
   - Update 2026-11-30: the maintainer switched the project to in-line development with "a simple 1-number version number". The `RELEASES.md` and `AGENTS.md` part is done in `railspike-dev` `main`. Left: the product README upgrade text, which still describes beta tags, and the first one-number release.

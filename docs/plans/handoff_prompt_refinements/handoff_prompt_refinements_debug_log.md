@@ -34,3 +34,19 @@ Inapplicable instructions
 
 Uncertain assessments
 - The host `AGENTS.md` still held a semver and beta-series paragraph after the Nov 30 rewrite; found on reload and removed in `d48a878`. Nothing in the rewrite flow prompted a search for leftovers.
+
+## 2026-12-04T08:10Z — Step 3
+*— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*
+
+Necessary/useful instructions
+- `docs/workflow/step3_development_plan_do.md`, Completion Contract for documentation-only work: naming the allowed files showed Step 1 and the epic checklist already link the rule, cutting the new links from six to four. Retain.
+- Step 2's "earliest check" for conflicting PR rules: running it before planning found one sentence, so the risk became a recheck rather than an open question. Retain.
+
+Redundant/unnecessary instructions
+- No supported findings.
+
+Inapplicable instructions
+- `docs/workflow/step3_development_plan_do.md`, known-user replay stage: no user or environment was named. The Stage 3 replay serves the reader outcome instead.
+
+Uncertain assessments
+- The replay needs the maintainer to paste a prompt into a new chat. The workflow has no rule for a check that only the maintainer can run, so Stage 3 marks it pending until reported.
