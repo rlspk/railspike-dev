@@ -12,7 +12,7 @@ Copy Railspike into the project by default after unpacking and reviewing it in a
 
 ## Problem
 
-The [installation log](../../../installation_log.txt) shows unnecessary Git-state prerequisites disrupting adoption and welcome failing to carry installation intent into the first substantial task (see the [failure modes checklist](./installation_process_improvements_failure_modes_checklist.md)).
+The installation log (`installation_log.txt`, a local file not on GitHub) shows unnecessary Git-state prerequisites disrupting adoption and welcome failing to carry installation intent into the first substantial task (see the [failure modes checklist](./installation_process_improvements_failure_modes_checklist.md)).
 
 ## Option A — Copy the reviewed snapshot
 

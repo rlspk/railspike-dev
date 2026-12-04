@@ -5,7 +5,7 @@ Extended estimates: enabled
 
 **Cycle estimate: 0.25**
 
-Status: planned; next permitted action: planning commit, then link repairs.
+Status: complete, on `railspike-dev` `main`; next permitted action: none for this cycle.
 
 ## Original request
 
@@ -47,14 +47,42 @@ Host link check before and after; a scripted check that each new GitHub path exi
 
 `railspike-dev` `main` at `ab8b585`; in-line, no branch.
 
-Planning commit: pending.
+Planning commit: `56d1481` (confirmed before any link edit).
 
 ## Dated execution history
 
 - 2026-12-04T08:00Z: record written. The 112-link count and the rough split (91 in the paper evidence, 12 in the effort report, 5 in the mermaid analysis, 4 others) were seen before intake, during `handoff_prompt_refinements` Stage 3.
 
+- 2026-12-04T08:10Z: mapped every broken link with a script that resolves each link from the file it was written in. Excerpts in the paper evidence file resolve against their own `- Repository:`/`- Path:` source, not the evidence file. Each target was checked against a fresh file list of its repository's default branch: `gulkily/v3` `main`, `gulkily/fdp` `master`, `rlspk/railspike` `main`, `rlspk/railspike-dev` `main`. Railspike plans captured from the old product layout now live in `railspike-dev`.
+- 2026-12-04T08:15Z, correction: the first dry run matched two FDP Step 4 links by file name to Railspike files inside v3, the wrong documents. The cause was a missing `docs/fdp/` submodule prefix; with it added, they point to `gulkily/fdp`. The only remaining name matches are the `startup_dependency_recovery` files, which the evidence file's own "Post-capture source movement" note says moved into that folder.
+- 2026-12-04T08:20Z: applied. 109 links now point to GitHub. Three links to `installation_log.txt` and `railspike.txt` became plain text, because those files are on the maintainer's machine and in no repository or tag.
+- Discovery, not fixed (outside the request): `installation_process_improvements_failure_modes_checklist.md` links `../../../README.md#installation-checks`. Written in the product, it now resolves to this repository's README, which has no such heading. The checker doesn't test anchors. Left for a follow-up.
+- Note: the paper evidence appendix is a frozen copy of its sources. Only link targets in it changed; its text, and the source hashes it records, are untouched.
+
 ## Study history
 
 - Intake 2026-12-04T08:00Z: **0.25**, single exposed Claude rater, R1/P2. Exposed to the link count and categories above; no target mapping done yet.
+- Execution entry: not recorded separately. The intake was written together with the full plan, just before the planning commit, so no separate reaffirmation was made. Recorded as missed, not backfilled.
+- Closeout 2026-12-04T08:25Z, P3: **Retrospective scope assessment: 0.25.** Fit judgment (implementing Claude agent): comfortable for one cycle. Acceptance: on `main` in line, no merge; the acceptance rule has no in-line case.
+
+## Outcome
+
+All 112 broken links fixed: 109 point to the file on GitHub, 3 name a local file in plain text. Limitation: `main`/`master` URLs break if those files move ("for now", as asked).
+
+## Verification
+
+- Passed: `python3 scripts/check-markdown-links.py .` checks 279 files with no broken links (112 before).
+- Passed: every new URL's path is in its repository's default-branch file list (script, zero unresolved).
+- Passed: a line-by-line comparison with link targets masked shows no other text change, except the three local-file links.
+- Passed: `git diff --check`.
+- Inapplicable: runtime, website, deployment, release; anchors are not checked by the tool.
+
+## Final review
+
+Seven files changed, 59 lines, all link targets; no duplication; within the authorized files. No concepts touched.
+
+## Commit/merge/publication status
+
+Planning `56d1481`; completion commit pending at writing, then on `main` and pushed. No tag or release.
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*

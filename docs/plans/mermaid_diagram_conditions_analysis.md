@@ -14,11 +14,11 @@ The debug log flags document-length pressure in Steps 2 and 3, but does not itse
 
 Source artifacts in the local consuming project:
 
-- [Step 1 assessment](../../../agent/v3-codex-2/docs/plans/high_traffic_mode/high_traffic_mode_step1_solution_assessment.md)
-- [Step 2 feature description](../../../agent/v3-codex-2/docs/plans/high_traffic_mode/high_traffic_mode_step2_feature_description.md)
-- [Step 3 development plan](../../../agent/v3-codex-2/docs/plans/high_traffic_mode/high_traffic_mode_step3_development_plan.md)
-- [Debug log](../../../agent/v3-codex-2/docs/plans/high_traffic_mode/high_traffic_mode_debug_log.md)
-- [Mermaid source](../../../agent/v3-codex-2/docs/plans/high_traffic_mode/high_traffic_mode_diagram.mmd)
+- [Step 1 assessment](https://github.com/gulkily/v3/blob/main/docs/plans/high_traffic_mode/high_traffic_mode_step1_solution_assessment.md)
+- [Step 2 feature description](https://github.com/gulkily/v3/blob/main/docs/plans/high_traffic_mode/high_traffic_mode_step2_feature_description.md)
+- [Step 3 development plan](https://github.com/gulkily/v3/blob/main/docs/plans/high_traffic_mode/high_traffic_mode_step3_development_plan.md)
+- [Debug log](https://github.com/gulkily/v3/blob/main/docs/plans/high_traffic_mode/high_traffic_mode_debug_log.md)
+- [Mermaid source](https://github.com/gulkily/v3/blob/main/docs/plans/high_traffic_mode/high_traffic_mode_diagram.mmd)
 
 ## Conditions to consider
 

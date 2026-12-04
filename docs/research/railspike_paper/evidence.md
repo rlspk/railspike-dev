@@ -1042,7 +1042,7 @@ Workflow instructions were not changed. Debug mode remains enabled. All planned 
 
 **Redundant/unnecessary instructions:** The overview and phase files repeat commit rules and require full reprints; consolidate those repetitions into a phase checklist.
 
-Sources and evidence: [Step 4 Do — Stage Boundary Protocol](../../fdp/docs/dev/feature_process/step4_implementation_do.md#stage-boundary-protocol-required) produced stage commits `ba02ff71`, `0472be5f`, and `8e1d4bba`, each with its summary. [Overview — Key Rules](../../fdp/FEATURE_DEVELOPMENT_PROCESS.md#key-rules) and [Step 4 Before](../../fdp/docs/dev/feature_process/step4_implementation_before.md) overlap with Do/After on commit gates; all three phase files were reprinted during this step. The suggestion targets duplicated presentation, not removal of approval or verification gates. Findings are advisory; process instructions were not changed.
+Sources and evidence: [Step 4 Do — Stage Boundary Protocol](https://github.com/gulkily/fdp/blob/master/docs/dev/feature_process/step4_implementation_do.md#stage-boundary-protocol-required) produced stage commits `ba02ff71`, `0472be5f`, and `8e1d4bba`, each with its summary. [Overview — Key Rules](https://github.com/gulkily/fdp/blob/master/FEATURE_DEVELOPMENT_PROCESS.md#key-rules) and [Step 4 Before](https://github.com/gulkily/fdp/blob/master/docs/dev/feature_process/step4_implementation_before.md) overlap with Do/After on commit gates; all three phase files were reprinted during this step. The suggestion targets duplicated presentation, not removal of approval or verification gates. Findings are advisory; process instructions were not changed.
 ``````
 
 </details>
@@ -1104,13 +1104,13 @@ Railspike produced an organized, tested Ubuntu 24.04 installer, but the delivery
 
 The principal failure was accepting scoped implementation evidence as sufficient evidence of the user's recovery outcome. The approved scope legitimately limited automatic installation. It also required actionable manual guidance outside that scope, but that requirement was not made concrete enough to prevent generic advice from passing acceptance. The agent owns that implementation and review failure; user approval of a narrow installer scope did not waive the manual-recovery requirement.
 
-This report requests improvements to Railspike's planning and acceptance instructions. It does not request automatic installation on the user's machine, silently broaden platform support, or discard the useful tests already completed. Product remediation is tracked in the [recovery checklist](../local_server_dependency_recovery_checklist.md).
+This report requests improvements to Railspike's planning and acceptance instructions. It does not request automatic installation on the user's machine, silently broaden platform support, or discard the useful tests already completed. Product remediation is tracked in the [recovery checklist](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_recovery_checklist.md).
 
 ## Evidence and sequence
 
-1. [Step 2, Core Requirements](local_server_dependency_install_step2_feature_description.md) limited automatic installation to Ubuntu 24.04/APT distribution PHP 8.3 and explicitly said: “Unsupported platforms receive actionable manual guidance.” Ordinary checks and startup were required to remain read-only and noninteractive.
-2. [Step 3, Key Risks](local_server_dependency_install_step3_development_plan.md) already recorded: “Workspace inspection found Ubuntu 22.04/PHP 8.1, not the target.” The response was to require disposable Ubuntu 24.04 verification. That was appropriate for the installer, but no equally concrete acceptance case was specified for recovery on the known user environment.
-3. [Step 4 evidence](local_server_dependency_install_test_evidence.json) records 39 disposable-environment cases and 31 runtime checks, including actual installation and HTTP read/write/shutdown. Those results establish the tested behavior; they do not establish the usefulness of Ubuntu 22.04 fallback instructions.
+1. [Step 2, Core Requirements](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) limited automatic installation to Ubuntu 24.04/APT distribution PHP 8.3 and explicitly said: “Unsupported platforms receive actionable manual guidance.” Ordinary checks and startup were required to remain read-only and noninteractive.
+2. [Step 3, Key Risks](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) already recorded: “Workspace inspection found Ubuntu 22.04/PHP 8.1, not the target.” The response was to require disposable Ubuntu 24.04 verification. That was appropriate for the installer, but no equally concrete acceptance case was specified for recovery on the known user environment.
+3. [Step 4 evidence](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_test_evidence.json) records 39 disposable-environment cases and 31 runtime checks, including actual installation and HTTP read/write/shutdown. Those results establish the tested behavior; they do not establish the usefulness of Ubuntu 22.04 fallback instructions.
 4. The completion handoff led with “Step 4 is complete” and test counts, linking to the summary. Although earlier updates and documents identified the target limitation, the final handoff did not prominently say that the user's Ubuntu 22.04 machine still lacked automatic installation and that its manual recovery experience had not been validated for usefulness.
 5. The user subsequently supplied the following output from `./v3 start` with PHP missing:
 
@@ -1129,7 +1129,7 @@ This report requests improvements to Railspike's planning and acceptance instruc
 
    Startup shortened this to “Install/enable this extension for the selected PHP CLI.” Optional intl guidance had the same package-discovery gap. The user first asked whether helpful options should have appeared, then said these extension messages also seemed unhelpful.
 
-7. [Platform detection](../../../scripts/php_setup_guidance.sh), [missing-PHP guidance](../../../scripts/local_server_dependencies.sh) and the [PHP capability report](../../../scripts/check_local_server_dependencies.php) explain the behavior: the concrete Ubuntu recipe is bounded to 24.04/PHP 8.3, leaving this 22.04/PHP 8.1 path generic. The output alone does not establish whether extension packages were absent or installed but disabled.
+7. [Platform detection](https://github.com/gulkily/v3/blob/main/scripts/php_setup_guidance.sh), [missing-PHP guidance](https://github.com/gulkily/v3/blob/main/scripts/local_server_dependencies.sh) and the [PHP capability report](https://github.com/gulkily/v3/blob/main/scripts/check_local_server_dependencies.php) explain the behavior: the concrete Ubuntu recipe is bounded to 24.04/PHP 8.3, leaving this 22.04/PHP 8.1 path generic. The output alone does not establish whether extension packages were absent or installed but disabled.
 
 ## Where the process failed
 
@@ -1155,7 +1155,7 @@ Stage commits, an implementation summary and extensive tests made the delivered 
 
 ### Debug feedback missed the product failure
 
-The [original completed-step debug report](local_server_dependency_install_debug_log.md) recognized valuable gates and instruction repetition but did not identify the unusable fallback subsequently reported by the user. Its positive assessment of contract verification was too broad for this recovery path. These later observations should supplement the historical report rather than erase it.
+The [original completed-step debug report](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_debug_log.md) recognized valuable gates and instruction repetition but did not identify the unusable fallback subsequently reported by the user. Its positive assessment of contract verification was too broad for this recovery path. These later observations should supplement the historical report rather than erase it.
 
 ## Proposed changes to Railspike instructions
 
@@ -1173,9 +1173,9 @@ These are proposals for the improver, not edits to Railspike in this change.
 
 ## Necessary/useful instructions to retain
 
-- **Source:** [Railspike Key Rules](../../railspike/RAILSPIKE.md), “A feature is a releasable vertical slice: normal entry, end-to-end outcome, and required recovery,” and [Step 4 After](../../railspike/docs/workflow/step4_implementation_after.md), checklist item 4. These already express the right principle. The failure shows that “required recovery” needs concrete evidence for the known excluded environment; retain and operationalize the rule rather than replacing it.
-- **Source:** [Step 4 Do](../../railspike/docs/workflow/step4_implementation_do.md), stage boundaries and contract completion. Real testing exposed package mapping and sudo/session defects and produced a useful supported-platform implementation. Keep real transactions, failure/interrupt tests, and stage-scoped history.
-- **Source:** [Railspike scope and approval rules](../../railspike/RAILSPIKE.md). Preserve deliberate limits and explicit authorization. A process fix should not encourage an agent to install packages on a user's host or silently add platform support to make a test pass.
+- **Source:** [Railspike Key Rules](https://github.com/rlspk/railspike/blob/main/RAILSPIKE.md), “A feature is a releasable vertical slice: normal entry, end-to-end outcome, and required recovery,” and [Step 4 After](https://github.com/rlspk/railspike/blob/main/docs/workflow/step4_implementation_after.md), checklist item 4. These already express the right principle. The failure shows that “required recovery” needs concrete evidence for the known excluded environment; retain and operationalize the rule rather than replacing it.
+- **Source:** [Step 4 Do](https://github.com/rlspk/railspike/blob/main/docs/workflow/step4_implementation_do.md), stage boundaries and contract completion. Real testing exposed package mapping and sudo/session defects and produced a useful supported-platform implementation. Keep real transactions, failure/interrupt tests, and stage-scoped history.
+- **Source:** [Railspike scope and approval rules](https://github.com/rlspk/railspike/blob/main/RAILSPIKE.md). Preserve deliberate limits and explicit authorization. A process fix should not encourage an agent to install packages on a user's host or silently add platform support to make a test pass.
 
 ## Redundant/unnecessary instructions
 
@@ -1415,13 +1415,13 @@ Railspike produced an organized, tested Ubuntu 24.04 installer, but the delivery
 
 The principal failure was accepting scoped implementation evidence as sufficient evidence of the user's recovery outcome. The approved scope legitimately limited automatic installation. It also required actionable manual guidance outside that scope, but that requirement was not made concrete enough to prevent generic advice from passing acceptance. The agent owns that implementation and review failure; user approval of a narrow installer scope did not waive the manual-recovery requirement.
 
-This report requests improvements to Railspike's planning and acceptance instructions. It does not request automatic installation on the user's machine, silently broaden platform support, or discard the useful tests already completed. Product remediation is tracked in the [recovery checklist](local_server_dependency_recovery_checklist.md).
+This report requests improvements to Railspike's planning and acceptance instructions. It does not request automatic installation on the user's machine, silently broaden platform support, or discard the useful tests already completed. Product remediation is tracked in the [recovery checklist](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_recovery_checklist.md).
 
 ## Evidence and sequence
 
-1. [Step 2, Core Requirements](local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) limited automatic installation to Ubuntu 24.04/APT distribution PHP 8.3 and explicitly said: “Unsupported platforms receive actionable manual guidance.” Ordinary checks and startup were required to remain read-only and noninteractive.
-2. [Step 3, Key Risks](local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) already recorded: “Workspace inspection found Ubuntu 22.04/PHP 8.1, not the target.” The response was to require disposable Ubuntu 24.04 verification. That was appropriate for the installer, but no equally concrete acceptance case was specified for recovery on the known user environment.
-3. [Step 4 evidence](local_server_dependency_install/local_server_dependency_install_test_evidence.json) records 39 disposable-environment cases and 31 runtime checks, including actual installation and HTTP read/write/shutdown. Those results establish the tested behavior; they do not establish the usefulness of Ubuntu 22.04 fallback instructions.
+1. [Step 2, Core Requirements](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) limited automatic installation to Ubuntu 24.04/APT distribution PHP 8.3 and explicitly said: “Unsupported platforms receive actionable manual guidance.” Ordinary checks and startup were required to remain read-only and noninteractive.
+2. [Step 3, Key Risks](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) already recorded: “Workspace inspection found Ubuntu 22.04/PHP 8.1, not the target.” The response was to require disposable Ubuntu 24.04 verification. That was appropriate for the installer, but no equally concrete acceptance case was specified for recovery on the known user environment.
+3. [Step 4 evidence](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_test_evidence.json) records 39 disposable-environment cases and 31 runtime checks, including actual installation and HTTP read/write/shutdown. Those results establish the tested behavior; they do not establish the usefulness of Ubuntu 22.04 fallback instructions.
 4. The completion handoff led with “Step 4 is complete” and test counts, linking to the summary. Although earlier updates and documents identified the target limitation, the final handoff did not prominently say that the user's Ubuntu 22.04 machine still lacked automatic installation and that its manual recovery experience had not been validated for usefulness.
 5. The user subsequently supplied the following output from `./v3 start` with PHP missing:
 
@@ -1440,7 +1440,7 @@ This report requests improvements to Railspike's planning and acceptance instruc
 
    Startup shortened this to “Install/enable this extension for the selected PHP CLI.” Optional intl guidance had the same package-discovery gap. The user first asked whether helpful options should have appeared, then said these extension messages also seemed unhelpful.
 
-7. [Platform detection](../../scripts/php_setup_guidance.sh), [missing-PHP guidance](../../scripts/local_server_dependencies.sh) and the [PHP capability report](../../scripts/check_local_server_dependencies.php) explain the behavior: the concrete Ubuntu recipe is bounded to 24.04/PHP 8.3, leaving this 22.04/PHP 8.1 path generic. The output alone does not establish whether extension packages were absent or installed but disabled.
+7. [Platform detection](https://github.com/gulkily/v3/blob/main/scripts/php_setup_guidance.sh), [missing-PHP guidance](https://github.com/gulkily/v3/blob/main/scripts/local_server_dependencies.sh) and the [PHP capability report](https://github.com/gulkily/v3/blob/main/scripts/check_local_server_dependencies.php) explain the behavior: the concrete Ubuntu recipe is bounded to 24.04/PHP 8.3, leaving this 22.04/PHP 8.1 path generic. The output alone does not establish whether extension packages were absent or installed but disabled.
 
 ## Where the process failed
 
@@ -1466,7 +1466,7 @@ Stage commits, an implementation summary and extensive tests made the delivered 
 
 ### Debug feedback missed the product failure
 
-The [original completed-step debug report](local_server_dependency_install/local_server_dependency_install_debug_log.md) recognized valuable gates and instruction repetition but did not identify the unusable fallback subsequently reported by the user. Its positive assessment of contract verification was too broad for this recovery path. These later observations should supplement the historical report rather than erase it.
+The [original completed-step debug report](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_debug_log.md) recognized valuable gates and instruction repetition but did not identify the unusable fallback subsequently reported by the user. Its positive assessment of contract verification was too broad for this recovery path. These later observations should supplement the historical report rather than erase it.
 
 ## Proposed changes to Railspike instructions
 
@@ -1484,9 +1484,9 @@ These are proposals for the improver, not edits to Railspike in this change.
 
 ## Necessary/useful instructions to retain
 
-- **Source:** [Railspike Key Rules](../railspike/RAILSPIKE.md), “A feature is a releasable vertical slice: normal entry, end-to-end outcome, and required recovery,” and [Step 4 After](../railspike/docs/workflow/step4_implementation_after.md), checklist item 4. These already express the right principle. The failure shows that “required recovery” needs concrete evidence for the known excluded environment; retain and operationalize the rule rather than replacing it.
-- **Source:** [Step 4 Do](../railspike/docs/workflow/step4_implementation_do.md), stage boundaries and contract completion. Real testing exposed package mapping and sudo/session defects and produced a useful supported-platform implementation. Keep real transactions, failure/interrupt tests, and stage-scoped history.
-- **Source:** [Railspike scope and approval rules](../railspike/RAILSPIKE.md). Preserve deliberate limits and explicit authorization. A process fix should not encourage an agent to install packages on a user's host or silently add platform support to make a test pass.
+- **Source:** [Railspike Key Rules](https://github.com/rlspk/railspike/blob/main/RAILSPIKE.md), “A feature is a releasable vertical slice: normal entry, end-to-end outcome, and required recovery,” and [Step 4 After](https://github.com/rlspk/railspike/blob/main/docs/workflow/step4_implementation_after.md), checklist item 4. These already express the right principle. The failure shows that “required recovery” needs concrete evidence for the known excluded environment; retain and operationalize the rule rather than replacing it.
+- **Source:** [Step 4 Do](https://github.com/rlspk/railspike/blob/main/docs/workflow/step4_implementation_do.md), stage boundaries and contract completion. Real testing exposed package mapping and sudo/session defects and produced a useful supported-platform implementation. Keep real transactions, failure/interrupt tests, and stage-scoped history.
+- **Source:** [Railspike scope and approval rules](https://github.com/rlspk/railspike/blob/main/RAILSPIKE.md). Preserve deliberate limits and explicit authorization. A process fix should not encourage an agent to install packages on a user's host or silently add platform support to make a test pass.
 
 ## Redundant/unnecessary instructions
 
@@ -2158,7 +2158,7 @@ Mode was enabled by explicit user request mid-step, after initial exploration ha
 <summary>Frozen source text: S01</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./homepage_from_scratch_step1_solution_assessment.md) · [Step 2](./homepage_from_scratch_step2_feature_description.md) · [Step 3](./homepage_from_scratch_step3_development_plan.md) · [Step 4](./homepage_from_scratch_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/homepage_from_scratch/homepage_from_scratch_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/homepage_from_scratch/homepage_from_scratch_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/homepage_from_scratch/homepage_from_scratch_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/homepage_from_scratch/homepage_from_scratch_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2275,7 +2275,7 @@ Debug mode: enabled
 <summary>Frozen source text: S02</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./project_debug_default_step1_solution_assessment.md) · [Step 2](./project_debug_default_step2_feature_description.md) · [Step 3](./project_debug_default_step3_development_plan.md) · [Step 4](./project_debug_default_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/project_debug_default/project_debug_default_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/project_debug_default/project_debug_default_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/project_debug_default/project_debug_default_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/project_debug_default/project_debug_default_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2326,7 +2326,7 @@ The approved documentation outcome is complete. No unresolved feature-specific v
 <summary>Frozen source text: S03</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./quiet_debug_mode_step1_solution_assessment.md) · [Step 2](./quiet_debug_mode_step2_feature_description.md) · [Step 3](./quiet_debug_mode_step3_development_plan.md) · [Step 4](./quiet_debug_mode_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/quiet_debug_mode/quiet_debug_mode_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/quiet_debug_mode/quiet_debug_mode_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/quiet_debug_mode/quiet_debug_mode_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/quiet_debug_mode/quiet_debug_mode_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2375,7 +2375,7 @@ Debug mode: enabled
 <summary>Frozen source text: S04</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./readme_and_essay_homepage_step1_solution_assessment.md) · [Step 2](./readme_and_essay_homepage_step2_feature_description.md) · [Step 3](./readme_and_essay_homepage_step3_development_plan.md) · [Step 4](./readme_and_essay_homepage_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/readme_and_essay_homepage/readme_and_essay_homepage_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/readme_and_essay_homepage/readme_and_essay_homepage_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/readme_and_essay_homepage/readme_and_essay_homepage_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/readme_and_essay_homepage/readme_and_essay_homepage_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2435,7 +2435,7 @@ Debug mode: enabled
 <summary>Frozen source text: S05</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./repo_cleanup_step1_solution_assessment.md) · [Step 2](./repo_cleanup_step2_feature_description.md) · [Step 3](./repo_cleanup_step3_development_plan.md) · [Step 4](./repo_cleanup_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/repo_cleanup/repo_cleanup_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/repo_cleanup/repo_cleanup_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/repo_cleanup/repo_cleanup_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/repo_cleanup/repo_cleanup_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2547,7 +2547,7 @@ Debug mode: enabled
 <summary>Frozen source text: S06</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./website_redesign_step1_solution_assessment.md) · [Step 2](./website_redesign_step2_feature_description.md) · [Step 3](./website_redesign_step3_development_plan.md) · [Step 4](./website_redesign_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/website_redesign/website_redesign_step1_solution_assessment.md) · [Step 2](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/website_redesign/website_redesign_step2_feature_description.md) · [Step 3](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/website_redesign/website_redesign_step3_development_plan.md) · [Step 4](https://github.com/rlspk/railspike-dev/blob/main/docs/plans/website_redesign/website_redesign_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2646,7 +2646,7 @@ Debug mode: enabled
 <summary>Frozen source text: S07</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./authentication_modes_documentation_step1_solution_assessment.md) · [Step 2](./authentication_modes_documentation_step2_feature_description.md) · [Step 3](./authentication_modes_documentation_step3_development_plan.md) · [Step 4](./authentication_modes_documentation_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/authentication_modes_documentation/authentication_modes_documentation_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/authentication_modes_documentation/authentication_modes_documentation_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/authentication_modes_documentation/authentication_modes_documentation_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/authentication_modes_documentation/authentication_modes_documentation_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2660,7 +2660,7 @@ Debug mode: enabled
 
 ## Stage 1 - Authentication Reference and README Entry
 
-- Changes: added the [authentication reference](../../reference/authentication_modes.md) with state/setting matrices, route exceptions, action limits, persistence, recovery, and pinned source/test evidence. Updated README discovery, public-key publication wording, and members-only exceptions.
+- Changes: added the [authentication reference](https://github.com/gulkily/v3/blob/main/docs/reference/authentication_modes.md) with state/setting matrices, route exceptions, action limits, persistence, recovery, and pinned source/test evidence. Updated README discovery, public-key publication wording, and members-only exceptions.
 - Verification: `php tests/run.php PrivateSiteAuthTest AuthNavigationTest InvitationIssuanceTest` — 19 passed. A second filtered run — 15 passed — covered the five automatic-guest/anonymous browser methods and ten server-session/access methods listed below. A third run of `FeatureFlagEvaluatorTest::testDefaultsMatchExistingSiteFlags`, `::testEnvironmentOverridesDefaults`, and `::testRepositoryValuesOverrideDefaultsButNotEnvironment` — 3 passed. Total: 37 passed, zero failures.
 - Verification: an ad hoc Python/PHP check validated all 23 reference links against Git objects/local files, resolved documentation URLs in repository and `/docs/` contexts, rendered the new page with `PublicMarkdownRenderer`, and checked all plan-navigation links. HTTP HEAD checks for all 16 distinct pinned GitHub evidence URLs returned 200. `git diff --check` passed; only README, the new reference, and this summary are included in the stage commit.
 - Notes: source inspection additionally covered invitation redemption eligibility, identity hints/clearing, publication before authentication and vote prewarming, route ordering, and host session policy. These are not claims of end-to-end production or browser coverage. No authentication logic changed. Existing `todo.txt` edits remain excluded.
@@ -2712,7 +2712,7 @@ The 15-method run used `php tests/run.php` with these `Class::method` filters:
 <summary>Frozen source text: S08</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./case_insensitive_tags_step1_solution_assessment.md) · [Step 2](./case_insensitive_tags_step2_feature_description.md) · [Step 3](./case_insensitive_tags_step3_development_plan.md) · [Step 4](./case_insensitive_tags_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/case_insensitive_tags/case_insensitive_tags_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/case_insensitive_tags/case_insensitive_tags_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/case_insensitive_tags/case_insensitive_tags_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/case_insensitive_tags/case_insensitive_tags_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2781,7 +2781,7 @@ php tests/run.php LocalAppSmokeTest::testTagBrowsingCombinesCaseVariantsWithoutD
 <summary>Frozen source text: S09</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./fdp_to_railspike_step1_solution_assessment.md) · [Step 2](./fdp_to_railspike_step2_feature_description.md) · [Step 3](./fdp_to_railspike_step3_development_plan.md) · [Step 4](./fdp_to_railspike_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/fdp_to_railspike/fdp_to_railspike_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/fdp_to_railspike/fdp_to_railspike_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/fdp_to_railspike/fdp_to_railspike_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/fdp_to_railspike/fdp_to_railspike_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2828,7 +2828,7 @@ Debug mode: enabled
 <summary>Frozen source text: S10</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./local_server_dependency_install_step1_solution_assessment.md) · [Step 2](./local_server_dependency_install_step2_feature_description.md) · [Step 3](./local_server_dependency_install_step3_development_plan.md) · [Step 4](./local_server_dependency_install_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2859,7 +2859,7 @@ Debug mode: enabled
 ## Stage 4 - Repeatable install-to-server acceptance
 - Changes: Added an explicit-root, checksum-verified, fresh-image harness that creates a new disposable Ubuntu rootfs, retains transcripts, and uses private mounts. Added PTY fixtures proving changed transactions require fresh confirmation and declined revisions never install. Acceptance testing refined sudo session handling: authenticate in the original terminal, isolate the privileged APT child, and use `setsid --wait` so reassessment waits for actual completion.
 - Verification: The final clean-image run (`acceptance-3`) passed every harness case: both aliases, missing PHP/Git/extensions, optional-only decline/install, untouched decline/EOF/noninteractive cases, unavailable privileges, already-ready snapshots, custom runtime/restrictions, network/lock/partial failure, root INT/TERM and password-authenticated sudo TERM cleanup, password-authenticated sudo installation, and subsequent manual startup. The existing runtime suite passed HTTP thread/reply writes and reads plus all 20 plain/PTY, optional-degradation, INT/TERM shutdown combinations with original port/log options. Host shell, changed-confirmation, syntax, and whitespace checks passed.
-- Evidence: [Durable test record](./local_server_dependency_install_test_evidence.json) includes exact image checksum, OS/runtime/package versions, source hashes, case results and lifecycle checks. Full local transcripts: `/home/wsl/.cache/v3-dependency-install/acceptance-3/logs/`.
+- Evidence: [Durable test record](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_test_evidence.json) includes exact image checksum, OS/runtime/package versions, source hashes, case results and lifecycle checks. Full local transcripts: `/home/wsl/.cache/v3-dependency-install/acceptance-3/logs/`.
 - Notes: Earlier acceptance iterations exposed test-terminal setup and detached sudo/wait issues; only the final corrected run establishes acceptance. No host package installation or application schema/deployment changes. Broader platform claims remain unverified.
 
 ## Stage 5 - Setup/recovery guidance and release evidence
@@ -2913,7 +2913,7 @@ python3 tests/local_server_dependency_runtime_test.py
 <summary>Frozen source text: S11</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./rebuild_thread_label_stall_step1_solution_assessment.md) · [Step 2](./rebuild_thread_label_stall_step2_feature_description.md) · [Step 3](./rebuild_thread_label_stall_step3_development_plan.md) · [Step 4](./rebuild_thread_label_stall_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/rebuild_thread_label_stall/rebuild_thread_label_stall_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/rebuild_thread_label_stall/rebuild_thread_label_stall_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/rebuild_thread_label_stall/rebuild_thread_label_stall_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/rebuild_thread_label_stall/rebuild_thread_label_stall_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -2972,7 +2972,7 @@ Planning commit: `686d8766`. Branch: `feature/rebuild-progress`.
 <summary>Frozen source text: S12</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./local_server_dependency_install_step1_solution_assessment.md) · [Step 2](./local_server_dependency_install_step2_feature_description.md) · [Step 3](./local_server_dependency_install_step3_development_plan.md) · [Step 4](./local_server_dependency_install_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step4_implementation_summary.md)
 
 ## Problem
 
@@ -2993,7 +2993,7 @@ Local-server checks identify missing dependencies, but users must install them m
 
 ## Delivery Scope
 
-Application change with CLI/setup documentation and recovery tests; local-server dependencies only. The separate [platform checklist](./local_server_dependency_platform_support_checklist.md) is a future backlog, not additional installer scope. Excludes deployment, remote credentials, configuration repair, repository setup, and other command dependencies.
+Application change with CLI/setup documentation and recovery tests; local-server dependencies only. The separate [platform checklist](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_platform_support_checklist.md) is a future backlog, not additional installer scope. Excludes deployment, remote credentials, configuration repair, repository setup, and other command dependencies.
 
 ## Completion Boundary
 
@@ -3040,7 +3040,7 @@ Enter explicit mode, review and confirm the batch, install, verify, then manuall
 <summary>Frozen source text: S13</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./local_server_dependency_install_step1_solution_assessment.md) · [Step 2](./local_server_dependency_install_step2_feature_description.md) · [Step 3](./local_server_dependency_install_step3_development_plan.md) · [Step 4](./local_server_dependency_install_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_install/local_server_dependency_install_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -3342,7 +3342,7 @@ Debug mode: enabled
 <summary>Frozen source text: S15</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./startup_dependency_recovery_step1_solution_assessment.md) · [Step 2](./startup_dependency_recovery_step2_feature_description.md) · [Step 3](./startup_dependency_recovery_step3_development_plan.md) · [Step 4](./startup_dependency_recovery_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step4_implementation_summary.md)
 
 Debug mode: enabled
 
@@ -3365,7 +3365,7 @@ The user's Ubuntu 22.04 startup failures identify missing PHP/extensions but lea
 
 ## Delivery scope
 
-Application change covering the [discovered guidance gaps](./local_server_dependency_recovery_checklist.md#fix-the-discovered-guidance-gaps), interactive startup recovery and the necessary Ubuntu 22.04 installer extension. Excludes broader platforms, automatic configuration repair, schema/deployment changes and installing packages on the user's host for testing.
+Application change covering the [discovered guidance gaps](https://github.com/gulkily/v3/blob/main/docs/plans/local_server_dependency_recovery_checklist.md#fix-the-discovered-guidance-gaps), interactive startup recovery and the necessary Ubuntu 22.04 installer extension. Excludes broader platforms, automatic configuration repair, schema/deployment changes and installing packages on the user's host for testing.
 
 ## Completion boundary
 
@@ -3412,7 +3412,7 @@ From ordinary `./v3 start`, recover either reported failure state—missing PHP,
 <summary>Frozen source text: S16</summary>
 
 ``````text
-> **Feature plan:** [Step 1](./startup_dependency_recovery_step1_solution_assessment.md) · [Step 2](./startup_dependency_recovery_step2_feature_description.md) · [Step 3](./startup_dependency_recovery_step3_development_plan.md) · [Step 4](./startup_dependency_recovery_step4_implementation_summary.md)
+> **Feature plan:** [Step 1](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step1_solution_assessment.md) · [Step 2](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step2_feature_description.md) · [Step 3](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step3_development_plan.md) · [Step 4](https://github.com/gulkily/v3/blob/main/docs/plans/startup_dependency_recovery/startup_dependency_recovery_step4_implementation_summary.md)
 
 Debug mode: enabled
 
