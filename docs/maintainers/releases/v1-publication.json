@@ -1,0 +1,29 @@
+{
+  "verified_at_utc": "2026-12-04T09:26:00Z",
+  "authorization": "User chose v1 for open question 1, then answered \"Confirm v1\" to the exact proposal (tag v1 on product main 62b3c94, release marked Latest), lifting the session's no-tags rule for this publication.",
+  "cycle": "railspike/release_without_betas",
+  "tag": "v1",
+  "release_url": "https://github.com/rlspk/railspike/releases/tag/v1",
+  "release_id": 468931659,
+  "published_at": "2026-12-04T09:24:37Z",
+  "prerelease": false,
+  "draft": false,
+  "latest": true,
+  "product_commit": "62b3c94816a284c2dd10df61afcdfe85416c5d36",
+  "product_branch": "main",
+  "tag_object": "9fa71d289bb5d9b16b875d095e17f32056fa6e38",
+  "tag_signed": false,
+  "tagger": "Ilya Gulko",
+  "previous_latest": "v0.6.1",
+  "body_matches_notes": "yes, except one trailing newline",
+  "method": "Claude's session created the annotated tag but the push was refused by the session git proxy (HTTP 403, twice). That local tag was never published. The maintainer created and pushed the annotated tag locally, then created the release with gh api (gh 2.4.0 lacks --verify-tag and --latest; make_latest=true). Claude verified the remote tag type, peeled commit, Latest release and body readback.",
+  "checks": {
+    "product_links": "passed, 19 files",
+    "git_workflow_fixture": "passed",
+    "range_whitespace_from_v0.7.0-beta.2": "passed",
+    "changed_product_files_from_v0.7.0-beta.2": 9,
+    "changed_product_files_from_v0.6.1": 13,
+    "live_handoff_in_new_chat": "passed 2026-12-04 (maintainer report)"
+  },
+  "host_installations_updated": false
+}
