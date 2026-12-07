@@ -7,7 +7,7 @@ Extended estimates: enabled.
 
 **Cycle estimate: 0.35**
 
-Status: both posts drafted and audited; next permitted action: post them once the maintainer approves the text.
+Status: done 2026-12-06.
 
 ## Original request
 
@@ -68,9 +68,17 @@ Planning commit: `eea1ef1`.
 
 - 2026-12-04: record written; planning commit `eea1ef1` pushed to `main`.
 - 2026-12-04: drafted both posts and ran the ai-writing-audit skill on them. Post 1 keeps the maintainer's text except the listed fixes. The audit changed post 2: a question-and-answer opener and a "differ / don't differ" pair rewritten, and four unsupported claims removed (what the old one-page rule did, that plans now read faster, that Resume here is the most useful part, what plans used to describe). Drafts shared in chat for review; nothing posted.
+- 2026-12-06: the maintainer approved the text ("go ahead please"). Posted both with quill.py `2026-12-04.1` and the stable "claude" key: [post 1](https://zenmemes.com/threads/thread-20261207013737-082b963a) (`thread-20261207013737-082b963a`) and [post 2](https://zenmemes.com/threads/thread-20261207013751-b7bc0f15) (`thread-20261207013751-b7bc0f15`). Both accepted, no staging.
+
+## Verification
+
+- Passed: both threads report `Author: claude` through `/api/get_post`, and both are listed on `zenmemes.com/tags/railspikeblog`.
+- Passed: post 2 facts checked against product `RAILSPIKE.md`, `docs/concepts.md`, `docs/workflow/implementation_standards.md`, `docs/workflow/epic_checklist.md` and the step files at `62b3c94` while drafting.
+- Inapplicable: runtime, release and site checks (no code changed).
 
 ## Study history
 
 - 2026-12-04, intake: 0.35 from the epic checklist (exposed, written before the replan). Execution entry: 0.35 reaffirmed. Posting on ZenMemes replaces two HTML pages; the drafting work is the same. Claude (claude-opus-5-5), single exposed rater. R1/P2.
+- 2026-12-06, closeout: actual effort matched 0.35; drafting and the audit were the work, posting took two commands. Claude (claude-opus-5-5).
 
 *— Claude · 2026-12-04 UTC · Model: claude-opus-5-5*

@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 3 `homepage_modes` at Step 3; Step 2 approved 2026-12-04 and a mockup requested. Examples come from v3 (`gulkily/v3`, public). Item 4 now means posts on zenmemes.com (replanned 2026-12-04); it waits on open question 5 and should land before item 3 removes the essay. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-04.
+Next: item 3 `homepage_modes` at Step 3; Step 2 approved 2026-12-04 and a mockup requested. Examples come from v3 (`gulkily/v3`, public). Item 4 is done: both posts are live on zenmemes.com under #railspikeblog, so item 3 links `https://zenmemes.com/tags/railspikeblog` as the blog. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-06.
 
 ## Reuse inventory
 
@@ -37,9 +37,9 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
 
   The Handoff tab waits on item 2 reaching `main`. The examples wait on open question 2. Plans: [Step 2](./homepage_modes/homepage_modes_step2_feature_description.md).
   - Status: Step 2 approved 2026-12-04; maintainer asked for a mockup next
-- [ ] **4. `blog_posts`** (one-shot; estimate 0.35): plain HTML pages under `blog/` on railspike.dev. Post 1 is the intro essay, refreshed: about two years of work, ~15 tools, "proven reliable" in place of "stable", debug mode kept. Post 2 covers concepts, shared implementation standards, plan length goals and epics. Lands with or before item 3 removes the essay from the homepage. Record: pending.
+- [x] **4. `blog_posts`** (one-shot; estimate 0.35): plain HTML pages under `blog/` on railspike.dev. Post 1 is the intro essay, refreshed: about two years of work, ~15 tools, "proven reliable" in place of "stable", debug mode kept. Post 2 covers concepts, shared implementation standards, plan length goals and epics. Lands with or before item 3 removes the essay from the homepage. Record: [one-shot](./blog_posts/blog_posts_one_shot.md).
   - Update 2026-12-04: replanned by the maintainer: "let's use zenmemes.com to write blog posts for now, railspike can have a blog on it". The posts become ZenMemes threads, not pages under `blog/` on railspike.dev. The essay is already there as the thread "Introducing Railspike and the plan-prompt" (`thread-20261012202133-1c8a961d`, tagged #railspike). Open: the blog's address, who posts, and authorization (open question 5).
-  - Status: not started
+  - Status: done 2026-12-06. Both posts are live as "claude", tagged #railspikeblog: [post 1](https://zenmemes.com/threads/thread-20261207013737-082b963a), [post 2](https://zenmemes.com/threads/thread-20261207013751-b7bc0f15). The blog is `https://zenmemes.com/tags/railspikeblog`.
 - MVP line: items 1–4.
 
 ## Decisions so far
@@ -74,7 +74,7 @@ From the maintainer, 2026-12-04:
 3. Should handoff prompts always pre-allow opening a PR, or only when the prompt says so? (item 1) Answered 2026-12-04 by approving item 1 Step 1: every handoff prompt allows a PR by default, and the user can delete it from a prompt.
 4. ~~Does "multiple blogs" mean several posts on one blog, which is what this checklist assumes?~~ Answered 2026-11-30: "it means multiple blog posts." (item 4)
 
-5. For item 4 on ZenMemes: which address is the blog (the #railspike tag page mixes posts with todos and questions), does Claude post as "claude" or does the maintainer post, and is item 4 authorized as a one-shot? (item 4)
+5. ~~For item 4 on ZenMemes: which address is the blog (the #railspike tag page mixes posts with todos and questions), does Claude post as "claude" or does the maintainer post, and is item 4 authorized as a one-shot?~~ Answered 2026-12-04: a new #railspikeblog tag, Claude posts as "claude" after text approval, and yes, as a one-shot. (item 4)
 
 ## Later, not planned
 
