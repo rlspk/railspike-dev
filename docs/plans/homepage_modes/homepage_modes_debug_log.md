@@ -32,3 +32,16 @@
 ### Uncertain assessments
 
 - Step 2's open question (Handoff example) was never answered. Step 3 chose the real prompt over a made-up v3 one and flags it. The workflow doesn't say whether an unanswered Step 2 open question blocks Step 3; suggest one line saying the plan may choose and must flag the choice.
+
+## 2026-12-07 — Step 4 complete
+*— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
+
+### Necessary/useful instructions
+
+- Step 4 Stage Boundary Protocol: in a split repository it produced pairs (site stage commit, then host summary commit), which kept each stage reviewable.
+- Implementation standards "final diff review": confirmed only `index.html` changed and caught nothing new; the title change was already recorded.
+
+### Uncertain assessments
+
+- Approval commit gate after a hook-forced draft commit: Step 3's content was pushed as "draft, not approved" before approval. The approval was then recorded in a separate commit with no content change. The workflow doesn't cover this case; suggest saying that a labeled draft commit plus a later approval-record commit satisfies the gate.
+- Live checks behind a proxy: github.com was blocked in the shell but reachable through the web tool. Worth a line in the standards that link checks may use whichever route can reach the site, recorded as such.

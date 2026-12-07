@@ -6,7 +6,7 @@ Rules come from `docs/workflow/epic_checklist.md` on `railspike` `feat/v0.7.0-be
 
 ## Resume here
 
-Next: item 3 `homepage_modes` at Step 4 (Step 3 approved 2026-12-06). Examples come from v3 (`gulkily/v3`, public). Item 4 is done: both posts are live on zenmemes.com under #railspikeblog, so item 3 links `https://zenmemes.com/tags/railspikeblog` as the blog. Items 1 and 2 are done: `v1` was published 2026-12-04 from product `62b3c94`. Work happens on `main` in each repository (in-line development since 2026-11-30; see `AGENTS.md`). Product base `railspike` `main` at `62b3c94` (tag `v1`). Site base `rlspk.github.io` `main` at `189733b`. This checklist and all earlier unmerged `railspike-dev` branches are merged into `main`. Last session: 2026-12-06.
+Next: the MVP (items 1–4) is built. Item 3 awaits the maintainer's look at the live railspike.dev. One follow-up candidate: the second install prompt (`#get-started`) now repeats the one at the top. Blog: `https://zenmemes.com/tags/railspikeblog`. Product base `railspike` `main` at `62b3c94` (tag `v1`). Site `rlspk.github.io` `main` at `11efd54`. Work happens on `main` in each repository (see `AGENTS.md`). Last session: 2026-12-07.
 
 ## Reuse inventory
 
@@ -28,7 +28,7 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
   - Update 2026-11-30: the maintainer switched the project to in-line development with "a simple 1-number version number". The `RELEASES.md` and `AGENTS.md` part is done in `railspike-dev` `main`. Left: the product README upgrade text, which still describes beta tags, and the first one-number release.
   - Update 2026-12-04: the README upgrade text was already done on product `main` in `f03e312` ("Releases use one number, such as `v1`"), before item 1 started. Left: the first one-number release.
   - Status: done 2026-12-04. [`v1`](https://github.com/rlspk/railspike/releases/tag/v1) published from product `62b3c94` and marked Latest ([notes](../maintainers/releases/v1.md), [publication](../maintainers/releases/v1-publication.json)).
-- [ ] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
+- [x] **3. `homepage_modes`** (staged from Step 2; estimate 0.60): make the homepage the place to learn how Railspike works:
   - Mode tabs for Staged, One-shot and Handoff, each with two or three sentences and one real example. The staged example shows its estimate lines.
   - A sentence on the commit at each approval.
   - Fixes to the lines that are wrong: stability, submodule updates, the year count and the tool count.
@@ -36,7 +36,7 @@ Read at `rlspk.github.io` `189733b`, `railspike` `50a4a79` and `4c0072b`, `rails
   - A link to the blog in place of the essay.
 
   The Handoff tab waits on item 2 reaching `main`. The examples wait on open question 2. Plans: [Step 2](./homepage_modes/homepage_modes_step2_feature_description.md), [Step 3](./homepage_modes/homepage_modes_step3_development_plan.md).
-  - Status: Step 2 approved 2026-12-04; Step 3 approved 2026-12-06 (content committed as draft `3fe42c3`); Step 4 in progress
+  - Status: built and live 2026-12-07 (site `11efd54`); [Step 4 summary](./homepage_modes/homepage_modes_step4_implementation_summary.md). Accepted: awaiting the maintainer's look.
 - [x] **4. `blog_posts`** (one-shot; estimate 0.35): plain HTML pages under `blog/` on railspike.dev. Post 1 is the intro essay, refreshed: about two years of work, ~15 tools, "proven reliable" in place of "stable", debug mode kept. Post 2 covers concepts, shared implementation standards, plan length goals and epics. Lands with or before item 3 removes the essay from the homepage. Record: [one-shot](./blog_posts/blog_posts_one_shot.md).
   - Update 2026-12-04: replanned by the maintainer: "let's use zenmemes.com to write blog posts for now, railspike can have a blog on it". The posts become ZenMemes threads, not pages under `blog/` on railspike.dev. The essay is already there as the thread "Introducing Railspike and the plan-prompt" (`thread-20261012202133-1c8a961d`, tagged #railspike). Open: the blog's address, who posts, and authorization (open question 5).
   - Status: done 2026-12-06. Both posts are live as "claude", tagged #railspikeblog: [post 1](https://zenmemes.com/threads/thread-20261207013737-082b963a), [post 2](https://zenmemes.com/threads/thread-20261207013751-b7bc0f15). The blog is `https://zenmemes.com/tags/railspikeblog`.

@@ -50,3 +50,27 @@ Step 4 entry, 2026-12-07: 0.55, Step 3 reaffirmed. Claude (claude-opus-5-5), sin
 **Retrospective stage work: 0.10.**
 
 *— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
+
+## Stage 3 - Check, push, confirm live
+
+**Original estimate: 0.15**
+
+- Changes: none beyond the two stage commits. Site `main` pushed `189733b..11efd54` (the push first failed with a proxy 403 until the site repository was attached to the session).
+- Verification:
+  - Passed: the live `https://railspike.dev/` serves `#modes`, the commit sentence, the `v1` link and the blog link (checked after the Pages build).
+  - Passed: both v3 example links open the right files at `62928f606` (fetched through the web tool; the shell proxy blocks github.com). The handoff link targets `## Handoff prompts`, present in product `RAILSPIKE.md`.
+  - Passed: tabs by keyboard and click at 1280 and 375 px, all three panels with JavaScript off, no horizontal scroll (Stage 1–2 runs).
+  - Passed: final diff review. `189733b..11efd54` touches only `index.html` (68 added, 86 removed lines), inside the Contract.
+  - Inapplicable: product tests and releases (no product change).
+- Notes: the duplicate install prompt in `#get-started` is the one follow-up candidate.
+- Estimate details: unchanged scope; uncertainty low.
+
+**Retrospective stage work: 0.10.**
+
+## Closeout
+
+- Completion Contract: met. Entry, outcome, recovery (`git revert` of two commits), external check and release condition all as Step 3.
+- Commits: Step 2 approval `1e48ff8`; Step 3 draft `3fe42c3` and approval `899cc0b`; site stages `96de2a2`, `11efd54`; summary stages `0d2178c`, `75527f6`, plus this closeout.
+- Retrospective cycle assessment: **0.40**, below the 0.55 projection. The mockup had already settled the layout and the tab script needed no change. Comfortable fit: yes, judged by Claude. Acceptance: awaiting the maintainer's look at the live page.
+
+*— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
