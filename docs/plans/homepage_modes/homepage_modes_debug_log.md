@@ -20,3 +20,15 @@
 ### Uncertain assessments
 
 - Work type: Step 2 offers "application change or documentation-only". A static marketing page with a small tab script fits neither well; this draft says "website change". Suggest clarifying how website work is classified.
+
+## 2026-12-07T01:55Z — Step 3 handoff
+*— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
+
+### Necessary/useful instructions
+
+- `step3_development_plan_before.md` "reconcile recorded requests against approved Step 2": the blog replan (item 4 on ZenMemes) changed Step 2's allowed-files note about shared CSS. The reconciliation showed it narrows scope rather than adding it, so no renewed Step 2 approval was needed.
+- Key Risks "High risk" prefix: applied to removing the essay, the one change a visitor would lose content from.
+
+### Uncertain assessments
+
+- Step 2's open question (Handoff example) was never answered. Step 3 chose the real prompt over a made-up v3 one and flags it. The workflow doesn't say whether an unanswered Step 2 open question blocks Step 3; suggest one line saying the plan may choose and must flag the choice.
