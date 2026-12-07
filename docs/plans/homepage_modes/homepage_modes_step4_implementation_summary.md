@@ -30,3 +30,23 @@ Step 4 entry, 2026-12-07: 0.55, Step 3 reaffirmed. Claude (claude-opus-5-5), sin
 **Retrospective stage work: 0.20.** Reusing the tab script left only copy.
 
 *— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
+
+## Stage 2 - Commit sentence, release link, story
+
+**Original estimate: 0.15**
+
+- Changes:
+  - Site `11efd54`: the commit sentence as a shaded note under the four steps; "Current release: v1 · all releases" under the install prompt.
+  - `#essay` replaced by `#story`: about two years, about 15 agentic tools, "isn't stable yet, but it has proven quite reliable", frequent changes with the submodule and upgrade routes; links to post 1 and `zenmemes.com/tags/railspikeblog`.
+  - Page `<title>` and `og:title` changed from the essay's title to "Railspike: plan-prompts for coding agents", since the essay is no longer on the page. Not named in Step 3; same file, needed for "every line left on the homepage is correct".
+- Verification:
+  - Passed: no "a year", "pretty stable", "infrequent" or the five-tool list left; `#essay` gone.
+  - Passed: both ZenMemes links resolve (checked at item 4 closeout, 2026-12-06).
+  - Passed: full-page screenshots at 1280 and 375 px; no horizontal scroll; tab checks from Stage 1 still pass.
+  - Passed: `git diff --check`.
+- Notes: as Step 3 expected, the second install prompt (`#get-started`) now sits right after the short story and reads as a repeat of the one at the top. Left in place (out of scope); a candidate follow-up.
+- Estimate details: original scope as Step 3, plus the title change; uncertainty low; no revision.
+
+**Retrospective stage work: 0.10.**
+
+*— Claude · 2026-12-07 UTC · Model: claude-opus-5-5*
