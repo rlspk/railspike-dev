@@ -7,7 +7,7 @@ Extended estimates: enabled
 
 Storage changes: none. This cycle changes product instruction text only.
 
-Status: planned; implementation not started; next permitted action: product edits on `feat/storage-checkpoints`.
+Status: implemented; product PR open for review; next permitted action: maintainer merge.
 
 ## Original request
 
@@ -78,10 +78,36 @@ None. This is workflow instruction text.
 - Runtime, UI, deployment and release checks are inapplicable (instruction text, no release cut).
 
 Starting revisions and branch: product `a60ce65` on `feat/storage-checkpoints`; dev `7c27d5f` on `plans/storage-checkpoints`.
-Planning commit: pending.
+Planning commit: `03a9047` (dev), before any product edit.
 
 ## Dated execution history
 
-- 2026-12-13: planned.
+- 2026-12-13: planned (`03a9047`).
+- 2026-12-13: implemented in product `6c2ea71` on `feat/storage-checkpoints`. `RAILSPIKE.md` has the new `### Storage changes` section under Planning Artifacts (between the plan navigation template and Agent attribution) and a revised Key Rules line. One-line pointers were added to `implementation_standards.md`, Step 1 (per-option line), Step 3 Do (line beside `Status:`; stages may not exceed it), Step 3 After (repeat it in the approval request), Step 4 Do (unnamed storage is changed scope; each stage summary lists its storage) and `one_shot.md` (template line beside `Status:`; unnamed storage exceeds the boundary).
+- Correction during implementation: the first insert put the section between two paragraphs of the approval commit gate, which detached the gate's product/development paragraph. It was moved before Agent attribution, and the template line was moved beside `Status:` to match the section's wording.
+
+## Outcome
+
+Delivered as planned. The four v3 suggestions map as follows: implementation standards (requirement, not "where possible"); Step 3 storage line seen by the approver (plus Step 1 and one-shot); Step 4 drift needs renewed approval. The CONTRIBUTING sentence stays v3's own, since Railspike has no read-model section. Host-specific markers are left to hosts by one sentence.
+
+Follow-up outside this cycle: after a release containing `6c2ea71` is synced into v3, drop v3's AGENTS.md bridge sentence ("Until Railspike itself carries these checkpoints…") and keep the v3-specific rules.
+
+## Verification
+
+- `python3 scripts/check-markdown-links.py ../railspike`, `perl …pl`, `node …mjs`: passed, 19 Markdown files, local links valid.
+- `bash scripts/check-railspike-git-workflow.sh ../railspike`: passed.
+- `git diff --check` (product): passed. File scope: the seven allowed product files only.
+- Runtime, UI, deployment and release checks: inapplicable (instruction text; no release cut).
+
+## Final review
+
+Diff read in full. The rule is stated once (`RAILSPIKE.md#storage-changes`), and each step file adds only the action at that point plus a link. No concepts touched.
+
+Commit/merge/publication status: dev `03a9047` plus this closeout on `plans/storage-checkpoints`; product `6c2ea71` on `feat/storage-checkpoints`, PR open, not merged; no release.
+
+## Study history
+
+- 2026-12-13 intake and execution entry **0.25**, R1/P2, single exposed Claude rater (wrote the v3 root-cause findings and the v3 rules).
+- 2026-12-13 closeout: retrospective scope assessment **0.20**; delivered scope matches the plan. Maintainer judgment pending.
 
 Attribution: Claude, 2026-12-13 UTC.
