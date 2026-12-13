@@ -85,6 +85,7 @@ Planning commit: `03a9047` (dev), before any product edit.
 - 2026-12-13: planned (`03a9047`).
 - 2026-12-13: implemented in product `6c2ea71` on `feat/storage-checkpoints`. `RAILSPIKE.md` has the new `### Storage changes` section under Planning Artifacts (between the plan navigation template and Agent attribution) and a revised Key Rules line. One-line pointers were added to `implementation_standards.md`, Step 1 (per-option line), Step 3 Do (line beside `Status:`; stages may not exceed it), Step 3 After (repeat it in the approval request), Step 4 Do (unnamed storage is changed scope; each stage summary lists its storage) and `one_shot.md` (template line beside `Status:`; unnamed storage exceeds the boundary).
 - Correction during implementation: the first insert put the section between two paragraphs of the approval commit gate, which detached the gate's product/development paragraph. It was moved before Agent attribution, and the template line was moved beside `Status:` to match the section's wording.
+- 2026-12-13, scope addition (pre-existing failure, fixed under the maintainer's standing rule that a check failing on the base commit is fixed as part of the work): the dev repo's own link check failed on `main` `7c27d5f` with all three runtimes. All 80 entries in `docs/maintainers/historical-link-baseline.txt` were stale, because `host_link_repair` (`1d28191`) pointed those links at GitHub. With an empty baseline every link resolves (293 files), so all entries were removed, keeping the two header comments. `REPOSITORY_SPLIT.md` says the list is now empty. Committed separately from the closeout.
 
 ## Outcome
 
@@ -97,6 +98,7 @@ Follow-up outside this cycle: after a release containing `6c2ea71` is synced int
 - `python3 scripts/check-markdown-links.py ../railspike`, `perl …pl`, `node …mjs`: passed, 19 Markdown files, local links valid.
 - `bash scripts/check-railspike-git-workflow.sh ../railspike`: passed.
 - `git diff --check` (product): passed. File scope: the seven allowed product files only.
+- Dev self-check, `check-markdown-links.{py,pl,mjs} . docs/maintainers/historical-link-baseline.txt`: failed on base `7c27d5f` (80 stale entries, exit 1 in all three); passes after the fix (293 files, exit 0 in all three).
 - Runtime, UI, deployment and release checks: inapplicable (instruction text; no release cut).
 
 ## Final review
