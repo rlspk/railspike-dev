@@ -77,3 +77,4 @@
 - [Release without betas](./release_without_betas/release_without_betas_one_shot.md): website refresh item 2; prepares `v1`, the first one-number release.
 - [Homepage modes](./homepage_modes/homepage_modes_step2_feature_description.md): website refresh item 3; mode tabs with real v3 examples on railspike.dev.
 - [Blog posts](./blog_posts/blog_posts_one_shot.md): website refresh item 4; two Railspike blog posts on zenmemes.com under #railspikeblog.
+- [Storage checkpoints](./storage_checkpoints/storage_checkpoints_one_shot.md): one-shot; any storage change is named in the plan where the approver sees it, justified against existing data, and needs renewed approval if implementation drifts. Upstream of v3 `schema_change_visibility`.

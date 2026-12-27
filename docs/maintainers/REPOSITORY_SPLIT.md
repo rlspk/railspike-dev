@@ -12,7 +12,7 @@ Unrelated untracked planning drafts, `installation_log.txt`, `railspike.txt`, `t
 
 ## Historical references
 
-[Exact historical link exceptions](./historical-link-baseline.txt) acknowledge preserved research transcripts whose relative links refer to other projects, and three references to untracked local source documents. Those are evidence, not live navigation or new broken-link exemptions. The checker reports the acknowledged count and rejects stale exceptions. Fix live links normally; never broadly exclude the research tree.
+[Exact historical link exceptions](./historical-link-baseline.txt) acknowledge preserved research transcripts whose relative links refer to other projects, and three references to untracked local source documents. Those are evidence, not live navigation or new broken-link exemptions. The checker reports the acknowledged count and rejects stale exceptions. Fix live links normally; never broadly exclude the research tree. Since 2026-12-13 the list is empty: `host_link_repair` (2026-12-04) pointed those links at GitHub, which left all 80 entries stale and failed the check until `storage_checkpoints` removed them.
 
 ## Ownership and recovery
 
